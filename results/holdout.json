@@ -1,0 +1,3799 @@
+{
+  "metrics": [
+    "category_gain",
+    "long_view_gain",
+    "ndcg_gain",
+    "changed",
+    "prediction_loss",
+    "violation",
+    "long_view_harm",
+    "long_view_help",
+    "hard_ild_gain",
+    "category_coverage_gain",
+    "same_author_pair_gain",
+    "known_author_pair_gain"
+  ],
+  "history_groups": [
+    "0",
+    "1–4",
+    "5–19",
+    "20"
+  ],
+  "scopes": [
+    "eligible",
+    "all_requests"
+  ],
+  "candidate_lengths": {
+    "1": 168568,
+    "2": 83861,
+    "3": 62183,
+    "4": 73077,
+    "5": 145208,
+    "6": 444795,
+    "7": 230860,
+    "8": 109432,
+    "9": 25247,
+    "10": 3478,
+    "11": 435,
+    "12": 33
+  },
+  "days": {
+    "2024-02-12": {
+      "requests": 195838,
+      "eligible": 96534,
+      "exposures": 1016252
+    },
+    "2024-02-13": {
+      "requests": 191993,
+      "eligible": 94387,
+      "exposures": 995642
+    },
+    "2024-02-14": {
+      "requests": 190034,
+      "eligible": 91637,
+      "exposures": 989321
+    },
+    "2024-02-15": {
+      "requests": 195827,
+      "eligible": 96195,
+      "exposures": 1017409
+    },
+    "2024-02-16": {
+      "requests": 189703,
+      "eligible": 91856,
+      "exposures": 981655
+    },
+    "2024-02-17": {
+      "requests": 195875,
+      "eligible": 98930,
+      "exposures": 1004815
+    },
+    "2024-02-18": {
+      "requests": 187907,
+      "eligible": 93541,
+      "exposures": 963523
+    }
+  },
+  "seeds": {
+    "42": {
+      "eligible": {
+        "users": 19187,
+        "ndcg_users": 17903,
+        "requests": 663080,
+        "ndcg_requests": 439609,
+        "original_user_macro": {
+          "long_view_categories": 0.7392402607258033,
+          "long_views": 0.9664853894852852,
+          "ndcg3": 0.6246429546501712,
+          "category_coverage": 2.2889894550789163,
+          "same_author_pairs": 0.0,
+          "known_author_pairs": 2.9867154119517205
+        },
+        "arms": {
+          "original/native": {
+            "user_macro_delta": {
+              "category_gain": 0.0,
+              "long_view_gain": 0.0,
+              "ndcg_gain": 0.0,
+              "changed": 0.0,
+              "prediction_loss": 0.0,
+              "violation": 0.0,
+              "long_view_harm": 0.0,
+              "long_view_help": 0.0,
+              "hard_ild_gain": 0.0,
+              "category_coverage_gain": 0.0,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0
+            },
+            "request_mean_delta": {
+              "category_gain": 0.0,
+              "long_view_gain": 0.0,
+              "ndcg_gain": 0.0,
+              "changed": 0.0,
+              "prediction_loss": 0.0,
+              "violation": 0.0,
+              "long_view_harm": 0.0,
+              "long_view_help": 0.0,
+              "hard_ild_gain": 0.0,
+              "category_coverage_gain": 0.0,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.7392402607258033,
+              "long_views": 0.9664853894852852,
+              "ndcg3": 0.6246429546501712,
+              "category_coverage": 2.2889894550789163
+            },
+            "mean_predicted_loss": 0.0,
+            "max_predicted_loss": 0.0,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 0,
+            "harmed_requests": 0,
+            "helped_requests": 0
+          },
+          "novelty/native": {
+            "user_macro_delta": {
+              "category_gain": 0.01202862813064514,
+              "long_view_gain": -0.0007388142621721302,
+              "ndcg_gain": -0.0004540257411363436,
+              "changed": 0.05441847818549443,
+              "prediction_loss": 0.0004084632909678929,
+              "violation": 0.0,
+              "long_view_harm": 0.010051532209401642,
+              "long_view_help": 0.009312717947229524,
+              "hard_ild_gain": 0.008341500457026028,
+              "category_coverage_gain": 0.05441847818549443,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0005457546578602347
+            },
+            "request_mean_delta": {
+              "category_gain": 0.011009229655546841,
+              "long_view_gain": -0.001287929058333836,
+              "ndcg_gain": -0.000635177819520536,
+              "changed": 0.06106201363334741,
+              "prediction_loss": 0.00045671601643602726,
+              "violation": 0.0,
+              "long_view_harm": 0.01042408155878627,
+              "long_view_help": 0.009136152500452435,
+              "hard_ild_gain": 0.00947019967424792,
+              "category_coverage_gain": 0.06106201363334741,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0007540568257223864
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.7512688888564484,
+              "long_views": 0.965746575223113,
+              "ndcg3": 0.6241889289090348,
+              "category_coverage": 2.3434079332644107
+            },
+            "mean_predicted_loss": 0.00045671601643602726,
+            "max_predicted_loss": 0.014999508307603025,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 40489,
+            "harmed_requests": 6912,
+            "helped_requests": 6058
+          },
+          "mmr/native": {
+            "user_macro_delta": {
+              "category_gain": 0.007974227762551854,
+              "long_view_gain": -0.0007549787698765125,
+              "ndcg_gain": -0.00039469334835286635,
+              "changed": 0.046186401005876954,
+              "prediction_loss": 0.00034430524985140177,
+              "violation": 0.0,
+              "long_view_harm": 0.008480422962927453,
+              "long_view_help": 0.00772544419305093,
+              "hard_ild_gain": 0.007619076946239556,
+              "category_coverage_gain": 0.043138821227105016,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0010201413741421825
+            },
+            "request_mean_delta": {
+              "category_gain": 0.007376183869216384,
+              "long_view_gain": -0.0009621765096217651,
+              "ndcg_gain": -0.0004513011467583282,
+              "changed": 0.05212945647584002,
+              "prediction_loss": 0.0003882757645381,
+              "violation": 0.0,
+              "long_view_harm": 0.008778729565060022,
+              "long_view_help": 0.007816553055438259,
+              "hard_ild_gain": 0.008704957672277512,
+              "category_coverage_gain": 0.04886288230681064,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.001188393557338481
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.7472144884883551,
+              "long_views": 0.9657304107154087,
+              "ndcg3": 0.6242482613018183,
+              "category_coverage": 2.332128276306021
+            },
+            "mean_predicted_loss": 0.0003882757645381,
+            "max_predicted_loss": 0.014999508307603025,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 34566,
+            "harmed_requests": 5821,
+            "helped_requests": 5183
+          },
+          "fixed_budget/native": {
+            "user_macro_delta": {
+              "category_gain": 0.01153627206595966,
+              "long_view_gain": -0.0008007477317225507,
+              "ndcg_gain": -0.0004469794572447992,
+              "changed": 0.05421840623834561,
+              "prediction_loss": 0.00040680887111831283,
+              "violation": 0.0,
+              "long_view_harm": 0.010024537422969453,
+              "long_view_help": 0.009223789691246908,
+              "hard_ild_gain": 0.008460141016046852,
+              "category_coverage_gain": 0.05316345894562668,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00103997622208497
+            },
+            "request_mean_delta": {
+              "category_gain": 0.01053417385534174,
+              "long_view_gain": -0.0012260963986246004,
+              "ndcg_gain": -0.0005909701464935132,
+              "changed": 0.060638233697291426,
+              "prediction_loss": 0.0004531025688791818,
+              "violation": 0.0,
+              "long_view_harm": 0.01033510285335103,
+              "long_view_help": 0.009109006454726428,
+              "hard_ild_gain": 0.009600902857373137,
+              "category_coverage_gain": 0.05948905109489051,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0012306207395789347
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.7507765327917629,
+              "long_views": 0.9656846417535626,
+              "ndcg3": 0.6241959751929264,
+              "category_coverage": 2.3421529140245427
+            },
+            "mean_predicted_loss": 0.0004531025688791818,
+            "max_predicted_loss": 0.014999508307603025,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 40208,
+            "harmed_requests": 6853,
+            "helped_requests": 6040
+          },
+          "personal_budget/native": {
+            "user_macro_delta": {
+              "category_gain": 0.009762784574925297,
+              "long_view_gain": -0.0005526147114104077,
+              "ndcg_gain": -0.00029277939034655603,
+              "changed": 0.04323566756860413,
+              "prediction_loss": 0.00026772757431718506,
+              "violation": 0.0,
+              "long_view_harm": 0.00815314390780653,
+              "long_view_help": 0.007600529196396117,
+              "hard_ild_gain": 0.006766458374324288,
+              "category_coverage_gain": 0.042375839831214915,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0007772469442287254
+            },
+            "request_mean_delta": {
+              "category_gain": 0.008742534837425348,
+              "long_view_gain": -0.0010300416239367798,
+              "ndcg_gain": -0.0004997903708255973,
+              "changed": 0.047113470471134705,
+              "prediction_loss": 0.0002824129771405474,
+              "violation": 0.0,
+              "long_view_harm": 0.008354949629004042,
+              "long_view_help": 0.0073249080050672615,
+              "hard_ild_gain": 0.007467801773541923,
+              "category_coverage_gain": 0.04616637509802739,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0009139168727755324
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.7490030453007286,
+              "long_views": 0.9659327747738747,
+              "ndcg3": 0.6243501752598246,
+              "category_coverage": 2.3313652949101313
+            },
+            "mean_predicted_loss": 0.0002824129771405474,
+            "max_predicted_loss": 0.014997227354888702,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 31240,
+            "harmed_requests": 5540,
+            "helped_requests": 4857
+          },
+          "continued_bce/native": {
+            "user_macro_delta": {
+              "category_gain": 0.0021617193504837777,
+              "long_view_gain": -0.0005136535449421459,
+              "ndcg_gain": -0.00041608127955356997,
+              "changed": 0.22272703693715507,
+              "prediction_loss": 0.001178218613375303,
+              "violation": 0.01715844256450384,
+              "long_view_harm": 0.014836205874278252,
+              "long_view_help": 0.014320980085064897,
+              "hard_ild_gain": 0.0014875733128586943,
+              "category_coverage_gain": 0.010747139857388273,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": -0.00024111031930539351
+            },
+            "request_mean_delta": {
+              "category_gain": 0.0017117089943898172,
+              "long_view_gain": -0.000630391506303915,
+              "ndcg_gain": -0.0005955882248188737,
+              "changed": 0.24111570247933883,
+              "prediction_loss": 0.0013398993011607121,
+              "violation": 0.02010617120106171,
+              "long_view_harm": 0.015260602038969657,
+              "long_view_help": 0.014628702419014298,
+              "hard_ild_gain": 0.001396638917375457,
+              "category_coverage_gain": 0.010101345237377088,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": -0.0001779574108704832
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.7414019800762871,
+              "long_views": 0.965971735940343,
+              "ndcg3": 0.6242268733706176,
+              "category_coverage": 2.2997365949363044
+            },
+            "mean_predicted_loss": 0.0013398993011607121,
+            "max_predicted_loss": 0.11775213202448775,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 13332,
+            "changed_requests": 159879,
+            "harmed_requests": 10119,
+            "helped_requests": 9700
+          },
+          "ddt/native": {
+            "user_macro_delta": {
+              "category_gain": 0.005066580376268492,
+              "long_view_gain": -0.0007313919671761449,
+              "ndcg_gain": -0.0007023866895175,
+              "changed": 0.24095877713177605,
+              "prediction_loss": 0.0014421832240824903,
+              "violation": 0.023743139636407406,
+              "long_view_harm": 0.0165111774663781,
+              "long_view_help": 0.015778939962900838,
+              "hard_ild_gain": 0.0025661958016131533,
+              "category_coverage_gain": 0.019266612917582172,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": -0.0001798904624060553
+            },
+            "request_mean_delta": {
+              "category_gain": 0.0040884961090667795,
+              "long_view_gain": -0.0008264462809917355,
+              "ndcg_gain": -0.0009173455867223218,
+              "changed": 0.259338239729746,
+              "prediction_loss": 0.001609302081977282,
+              "violation": 0.027112867225674128,
+              "long_view_harm": 0.01675363455389998,
+              "long_view_help": 0.015925680159256803,
+              "hard_ild_gain": 0.002627133980816846,
+              "category_coverage_gain": 0.01953459612716414,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": -3.3178500331785e-05
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.7443068411020718,
+              "long_views": 0.965753997518109,
+              "ndcg3": 0.6239405679606537,
+              "category_coverage": 2.3082560679964983
+            },
+            "mean_predicted_loss": 0.001609302081977282,
+            "max_predicted_loss": 0.14934987320213292,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 17978,
+            "changed_requests": 171962,
+            "harmed_requests": 11109,
+            "helped_requests": 10560
+          },
+          "learned_fixed/native": {
+            "user_macro_delta": {
+              "category_gain": 0.008240861934428273,
+              "long_view_gain": 0.004128640547003288,
+              "ndcg_gain": 0.0020092827288710115,
+              "changed": 0.1077114793617934,
+              "prediction_loss": 0.0008099147362291134,
+              "violation": 0.0,
+              "long_view_harm": 0.015375149422242457,
+              "long_view_help": 0.019503789969245674,
+              "hard_ild_gain": 0.002885700467042354,
+              "category_coverage_gain": 0.01934785972926811,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0005367647246524063
+            },
+            "request_mean_delta": {
+              "category_gain": 0.009249261024310793,
+              "long_view_gain": 0.0050491645050371,
+              "ndcg_gain": 0.0026922743752761723,
+              "changed": 0.12048470772757434,
+              "prediction_loss": 0.0009061273198451305,
+              "violation": 0.0,
+              "long_view_harm": 0.014958979308680702,
+              "long_view_help": 0.0200081438137178,
+              "hard_ild_gain": 0.0031886549637047826,
+              "category_coverage_gain": 0.0214664897146649,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0006454726428183628
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.7474811226602316,
+              "long_views": 0.9706140300322884,
+              "ndcg3": 0.6266522373790422,
+              "category_coverage": 2.3083373148081843
+            },
+            "mean_predicted_loss": 0.0009061273198451305,
+            "max_predicted_loss": 0.014999949815568193,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 79891,
+            "harmed_requests": 9919,
+            "helped_requests": 13267
+          },
+          "learned_dynamic/native": {
+            "user_macro_delta": {
+              "category_gain": 0.006927169045004081,
+              "long_view_gain": 0.003416942580827921,
+              "ndcg_gain": 0.0015764461472107512,
+              "changed": 0.08683770839802918,
+              "prediction_loss": 0.0005298009160709749,
+              "violation": 0.0,
+              "long_view_harm": 0.01261627842427024,
+              "long_view_help": 0.016033221005098117,
+              "hard_ild_gain": 0.002319747316497066,
+              "category_coverage_gain": 0.015469725654768137,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0004036451918879235
+            },
+            "request_mean_delta": {
+              "category_gain": 0.00753906014357242,
+              "long_view_gain": 0.00404777704047777,
+              "ndcg_gain": 0.0021302758638616246,
+              "changed": 0.09445315798998613,
+              "prediction_loss": 0.0005578407207817254,
+              "violation": 0.0,
+              "long_view_harm": 0.012153887916993424,
+              "long_view_help": 0.016201664957471194,
+              "hard_ild_gain": 0.002523074138867187,
+              "category_coverage_gain": 0.016857694395849672,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0004675152319478796
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.7461674297708074,
+              "long_views": 0.9699023320661131,
+              "ndcg3": 0.6262194007973819,
+              "category_coverage": 2.3044591807336845
+            },
+            "mean_predicted_loss": 0.0005578407207817254,
+            "max_predicted_loss": 0.014999193867216954,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 62630,
+            "harmed_requests": 8059,
+            "helped_requests": 10743
+          },
+          "novelty/matched": {
+            "user_macro_delta": {
+              "category_gain": 0.007219902866081884,
+              "long_view_gain": -0.0005206703153337229,
+              "ndcg_gain": -0.00024737027057943685,
+              "changed": 0.03263523515601635,
+              "prediction_loss": 0.00018513978850038252,
+              "violation": 0.0,
+              "long_view_harm": 0.006247183042692572,
+              "long_view_help": 0.0057265127273588455,
+              "hard_ild_gain": 0.00500303937084384,
+              "category_coverage_gain": 0.03263523515601635,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00030508801971488404
+            },
+            "request_mean_delta": {
+              "category_gain": 0.006635700066357001,
+              "long_view_gain": -0.0008158894854316222,
+              "ndcg_gain": -0.00038963142914074874,
+              "changed": 0.03685226518670447,
+              "prediction_loss": 0.0002079269265745793,
+              "violation": 0.0,
+              "long_view_harm": 0.006325028654159378,
+              "long_view_help": 0.005509139168727755,
+              "hard_ild_gain": 0.005716127767388306,
+              "category_coverage_gain": 0.03685226518670447,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00044338541352476323
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.7464601635918852,
+              "long_views": 0.9659647191699514,
+              "ndcg3": 0.6243955843795918,
+              "category_coverage": 2.3216246902349327
+            },
+            "mean_predicted_loss": 0.0002079269265745793,
+            "max_predicted_loss": 0.011249419132252534,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 24436,
+            "harmed_requests": 4194,
+            "helped_requests": 3653
+          },
+          "mmr/matched": {
+            "user_macro_delta": {
+              "category_gain": 0.0059917145164007524,
+              "long_view_gain": -0.00042588610369702714,
+              "ndcg_gain": -0.000300210764120986,
+              "changed": 0.034942790560535286,
+              "prediction_loss": 0.0001963775094841297,
+              "violation": 0.0,
+              "long_view_harm": 0.006459923522699199,
+              "long_view_help": 0.0060340374190021705,
+              "hard_ild_gain": 0.005745094838558419,
+              "category_coverage_gain": 0.03243403670025949,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0007461392810501459
+            },
+            "request_mean_delta": {
+              "category_gain": 0.005527236532545093,
+              "long_view_gain": -0.0007480243711166073,
+              "ndcg_gain": -0.00034923315993911025,
+              "changed": 0.03949448030403571,
+              "prediction_loss": 0.00022184568423565802,
+              "violation": 0.0,
+              "long_view_harm": 0.006661337998431562,
+              "long_view_help": 0.005913313627314954,
+              "hard_ild_gain": 0.006579899861253611,
+              "category_coverage_gain": 0.036876395005127585,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0008656572359292997
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.7452319752422041,
+              "long_views": 0.9660595033815882,
+              "ndcg3": 0.6243427438860502,
+              "category_coverage": 2.321423491779176
+            },
+            "mean_predicted_loss": 0.00022184568423565802,
+            "max_predicted_loss": 0.011249106212866598,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 26188,
+            "harmed_requests": 4417,
+            "helped_requests": 3921
+          },
+          "personal_budget/matched": {
+            "user_macro_delta": {
+              "category_gain": 0.007744284130175895,
+              "long_view_gain": -0.0005871858070984672,
+              "ndcg_gain": -0.0002380509986620127,
+              "changed": 0.03460502364909558,
+              "prediction_loss": 0.0002153593465824243,
+              "violation": 0.0,
+              "long_view_harm": 0.00670253445110297,
+              "long_view_help": 0.006115348644004494,
+              "hard_ild_gain": 0.005424443691573102,
+              "category_coverage_gain": 0.033950156369958295,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0006509375720635213
+            },
+            "request_mean_delta": {
+              "category_gain": 0.007003679797309525,
+              "long_view_gain": -0.0008173975990830669,
+              "ndcg_gain": -0.0003946291213359188,
+              "changed": 0.03772395487723955,
+              "prediction_loss": 0.00022641214725654065,
+              "violation": 0.0,
+              "long_view_harm": 0.006709597635277794,
+              "long_view_help": 0.005892200036194728,
+              "hard_ild_gain": 0.005978539542739684,
+              "category_coverage_gain": 0.036977438619774386,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0007570730530252759
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.7469845448559792,
+              "long_views": 0.9658982036781867,
+              "ndcg3": 0.6244049036515091,
+              "category_coverage": 2.3229396114488745
+            },
+            "mean_predicted_loss": 0.00022641214725654065,
+            "max_predicted_loss": 0.014997227354888702,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 25014,
+            "harmed_requests": 4449,
+            "helped_requests": 3907
+          },
+          "learned_fixed/matched": {
+            "user_macro_delta": {
+              "category_gain": 0.005527763461840535,
+              "long_view_gain": 0.002447671014120528,
+              "ndcg_gain": 0.0010581327335932365,
+              "changed": 0.02947575825770342,
+              "prediction_loss": 0.00016550848252709673,
+              "violation": 0.0,
+              "long_view_harm": 0.004011391412671249,
+              "long_view_help": 0.0064590624267917805,
+              "hard_ild_gain": 0.0020139788978910185,
+              "category_coverage_gain": 0.013507834909375864,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00036480296059332917
+            },
+            "request_mean_delta": {
+              "category_gain": 0.00524823550702781,
+              "long_view_gain": 0.002112867225674127,
+              "ndcg_gain": 0.0011180424269762316,
+              "changed": 0.032901007419919165,
+              "prediction_loss": 0.00018433841511538703,
+              "violation": 0.0,
+              "long_view_harm": 0.004227242564999698,
+              "long_view_help": 0.006340109790673825,
+              "hard_ild_gain": 0.002201594578834191,
+              "category_coverage_gain": 0.014977076672498039,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0004222718224045364
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.7447680241876439,
+              "long_views": 0.9689330604994058,
+              "ndcg3": 0.6257010873837644,
+              "category_coverage": 2.3024972899882923
+            },
+            "mean_predicted_loss": 0.00018433841511538703,
+            "max_predicted_loss": 0.011249419132252534,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 21816,
+            "harmed_requests": 2803,
+            "helped_requests": 4204
+          }
+        }
+      },
+      "all_requests": {
+        "users": 26579,
+        "ndcg_users": 21016,
+        "requests": 1347177,
+        "ndcg_requests": 797383,
+        "original_user_macro": {
+          "long_view_categories": 0.46337310369803236,
+          "long_views": 0.609719332970843,
+          "ndcg3": 0.6493672748420921,
+          "category_coverage": 1.7330592428780736,
+          "same_author_pairs": 0.0,
+          "known_author_pairs": 1.8155020897527199
+        },
+        "arms": {
+          "original/native": {
+            "user_macro_delta": {
+              "category_gain": 0.0,
+              "long_view_gain": 0.0,
+              "ndcg_gain": 0.0,
+              "changed": 0.0,
+              "prediction_loss": 0.0,
+              "violation": 0.0,
+              "long_view_harm": 0.0,
+              "long_view_help": 0.0,
+              "hard_ild_gain": 0.0,
+              "category_coverage_gain": 0.0,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0
+            },
+            "request_mean_delta": {
+              "category_gain": 0.0,
+              "long_view_gain": 0.0,
+              "ndcg_gain": 0.0,
+              "changed": 0.0,
+              "prediction_loss": 0.0,
+              "violation": 0.0,
+              "long_view_harm": 0.0,
+              "long_view_help": 0.0,
+              "hard_ild_gain": 0.0,
+              "category_coverage_gain": 0.0,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.46337310369803236,
+              "long_views": 0.609719332970843,
+              "ndcg3": 0.6493672748420921,
+              "category_coverage": 1.7330592428780736
+            },
+            "mean_predicted_loss": 0.0,
+            "max_predicted_loss": 0.0,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 0,
+            "harmed_requests": 0,
+            "helped_requests": 0
+          },
+          "novelty/native": {
+            "user_macro_delta": {
+              "category_gain": 0.004047239762099041,
+              "long_view_gain": -0.0002641010098955115,
+              "ndcg_gain": -0.00016801522699871356,
+              "changed": 0.01826949322815254,
+              "prediction_loss": 0.000137931524351671,
+              "violation": 0.0,
+              "long_view_harm": 0.0033784161037899462,
+              "long_view_help": 0.003114315093894439,
+              "hard_ild_gain": 0.002806995362772237,
+              "category_coverage_gain": 0.01826949322815254,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00020693389472163241
+            },
+            "request_mean_delta": {
+              "category_gain": 0.0054187385918851045,
+              "long_view_gain": -0.0006339181859547781,
+              "ndcg_gain": -0.00035018289336693066,
+              "changed": 0.03005469956805973,
+              "prediction_loss": 0.00022479544720433985,
+              "violation": 0.0,
+              "long_view_harm": 0.005130728924261622,
+              "long_view_help": 0.004496810738306845,
+              "hard_ild_gain": 0.00466122862845811,
+              "category_coverage_gain": 0.03005469956805973,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0003711464788962401
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.4674203434601314,
+              "long_views": 0.6094552319609475,
+              "ndcg3": 0.6491992596150934,
+              "category_coverage": 1.7513287361062262
+            },
+            "mean_predicted_loss": 0.00022479544720433985,
+            "max_predicted_loss": 0.014999508307603025,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 40489,
+            "harmed_requests": 6912,
+            "helped_requests": 6058
+          },
+          "mmr/native": {
+            "user_macro_delta": {
+              "category_gain": 0.002731851994879858,
+              "long_view_gain": -0.00022290601131992957,
+              "ndcg_gain": -0.00015226207090636757,
+              "changed": 0.015554454655925977,
+              "prediction_loss": 0.00011630917392120284,
+              "violation": 0.0,
+              "long_view_harm": 0.002829991520505806,
+              "long_view_help": 0.002607085509185877,
+              "hard_ild_gain": 0.002571654961009572,
+              "category_coverage_gain": 0.014533804240715436,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00036905763167250017
+            },
+            "request_mean_delta": {
+              "category_gain": 0.0036305548565630204,
+              "long_view_gain": -0.0004735829070716023,
+              "ndcg_gain": -0.00024880897363661116,
+              "changed": 0.025658098379054868,
+              "prediction_loss": 0.00019110918160711128,
+              "violation": 0.0,
+              "long_view_harm": 0.004320887307310027,
+              "long_view_help": 0.0038473044002384246,
+              "hard_ild_gain": 0.004284576810125004,
+              "category_coverage_gain": 0.024050291832476357,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0005849268507404743
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.4661049556929122,
+              "long_views": 0.6094964269595231,
+              "ndcg3": 0.6492150127711858,
+              "category_coverage": 1.747593047118789
+            },
+            "mean_predicted_loss": 0.00019110918160711128,
+            "max_predicted_loss": 0.014999508307603025,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 34566,
+            "harmed_requests": 5821,
+            "helped_requests": 5183
+          },
+          "fixed_budget/native": {
+            "user_macro_delta": {
+              "category_gain": 0.003875529129217784,
+              "long_view_gain": -0.0002863764862979784,
+              "ndcg_gain": -0.00016406246707737605,
+              "changed": 0.01823561137653414,
+              "prediction_loss": 0.00013771180502642255,
+              "violation": 0.0,
+              "long_view_harm": 0.0033832286356194957,
+              "long_view_help": 0.00309685214932152,
+              "hard_ild_gain": 0.0028502930494325686,
+              "category_coverage_gain": 0.017849427132126575,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00038140968864313707
+            },
+            "request_mean_delta": {
+              "category_gain": 0.005184916310180474,
+              "long_view_gain": -0.0006034841746852864,
+              "ndcg_gain": -0.00032581055167951517,
+              "changed": 0.02984611524692004,
+              "prediction_loss": 0.00022301690971001425,
+              "violation": 0.0,
+              "long_view_harm": 0.005086933639751866,
+              "long_view_help": 0.00448344946506658,
+              "hard_ild_gain": 0.0047255606848001265,
+              "category_coverage_gain": 0.02928048801308217,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0006057110535586638
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.46724863282725015,
+              "long_views": 0.6094329564845451,
+              "ndcg3": 0.6492032123750148,
+              "category_coverage": 1.7509086700102001
+            },
+            "mean_predicted_loss": 0.00022301690971001425,
+            "max_predicted_loss": 0.014999508307603025,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 40208,
+            "harmed_requests": 6853,
+            "helped_requests": 6040
+          },
+          "personal_budget/native": {
+            "user_macro_delta": {
+              "category_gain": 0.00327944912664653,
+              "long_view_gain": -0.00019105705455930449,
+              "ndcg_gain": -9.18882424597488e-05,
+              "changed": 0.01452612241452111,
+              "prediction_loss": 9.079923359344887e-05,
+              "violation": 0.0,
+              "long_view_harm": 0.0027354555770779604,
+              "long_view_help": 0.0025443985225186557,
+              "hard_ild_gain": 0.0022800702230090435,
+              "category_coverage_gain": 0.014219135642276904,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0002828156043059758
+            },
+            "request_mean_delta": {
+              "category_gain": 0.004303072276323008,
+              "long_view_gain": -0.0005069860901722639,
+              "ndcg_gain": -0.00027554179751545995,
+              "changed": 0.02318923200143708,
+              "prediction_loss": 0.000139003558465112,
+              "violation": 0.0,
+              "long_view_harm": 0.00411230298617034,
+              "long_view_help": 0.003605316895998076,
+              "hard_ild_gain": 0.0036756491537490456,
+              "category_coverage_gain": 0.022723072023943403,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00044982953242224296
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.4666525528246789,
+              "long_views": 0.6095282759162837,
+              "ndcg3": 0.6492753865996324,
+              "category_coverage": 1.7472783785203505
+            },
+            "mean_predicted_loss": 0.000139003558465112,
+            "max_predicted_loss": 0.014997227354888702,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 31240,
+            "harmed_requests": 5540,
+            "helped_requests": 4857
+          },
+          "continued_bce/native": {
+            "user_macro_delta": {
+              "category_gain": 0.0006939178608114336,
+              "long_view_gain": -0.00011872848675116333,
+              "ndcg_gain": -0.00017604359063267417,
+              "changed": 0.07064094755636537,
+              "prediction_loss": 0.000367210905382034,
+              "violation": 0.00520508997240612,
+              "long_view_harm": 0.0046854917704106805,
+              "long_view_help": 0.004566148789869467,
+              "hard_ild_gain": 0.00045606065948966307,
+              "category_coverage_gain": 0.0032696626004504467,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": -5.427204907007515e-05
+            },
+            "request_mean_delta": {
+              "category_gain": 0.0008425025070944649,
+              "long_view_gain": -0.0003102784563572567,
+              "ndcg_gain": -0.0003283565663230847,
+              "changed": 0.11867705579890393,
+              "prediction_loss": 0.0006594979194371973,
+              "violation": 0.009896249713289345,
+              "long_view_harm": 0.007511262439902106,
+              "long_view_help": 0.007200241690587058,
+              "hard_ild_gain": 0.000687425136662308,
+              "category_coverage_gain": 0.0049718782312940316,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": -8.759056901951265e-05
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.4640670215588438,
+              "long_views": 0.6096006044840918,
+              "ndcg3": 0.6491912312514594,
+              "category_coverage": 1.736328905478524
+            },
+            "mean_predicted_loss": 0.0006594979194371973,
+            "max_predicted_loss": 0.11775213202448775,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 13332,
+            "changed_requests": 159879,
+            "harmed_requests": 10119,
+            "helped_requests": 9700
+          },
+          "ddt/native": {
+            "user_macro_delta": {
+              "category_gain": 0.001586674079914369,
+              "long_view_gain": -0.00023894689314848833,
+              "ndcg_gain": -0.00038825281202813257,
+              "changed": 0.0762891712892719,
+              "prediction_loss": 0.00044847166145380735,
+              "violation": 0.007251973247927369,
+              "long_view_harm": 0.0052657602154351285,
+              "long_view_help": 0.005026420972183758,
+              "hard_ild_gain": 0.0008253574744962735,
+              "category_coverage_gain": 0.0061700477266273725,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": -2.9257846698697833e-05
+            },
+            "request_mean_delta": {
+              "category_gain": 0.0020123562085754138,
+              "long_view_gain": -0.0004067765408702791,
+              "ndcg_gain": -0.000505746142109141,
+              "changed": 0.12764618160791047,
+              "prediction_loss": 0.000792097864287689,
+              "violation": 0.013344942795193208,
+              "long_view_harm": 0.008246132468116662,
+              "long_view_help": 0.00783861363428859,
+              "hard_ild_gain": 0.0012930743324745257,
+              "category_coverage_gain": 0.009614920682285996,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": -1.6330445071434563e-05
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.4649597777779467,
+              "long_views": 0.6094803860776945,
+              "ndcg3": 0.648979022030064,
+              "category_coverage": 1.7392292906047009
+            },
+            "mean_predicted_loss": 0.000792097864287689,
+            "max_predicted_loss": 0.14934987320213292,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 17978,
+            "changed_requests": 171962,
+            "harmed_requests": 11109,
+            "helped_requests": 10560
+          },
+          "learned_fixed/native": {
+            "user_macro_delta": {
+              "category_gain": 0.002794059142613217,
+              "long_view_gain": 0.0014086267928615553,
+              "ndcg_gain": 0.0011183670656316797,
+              "changed": 0.03523063442155643,
+              "prediction_loss": 0.00026570776479291233,
+              "violation": 0.0,
+              "long_view_harm": 0.00492644527815154,
+              "long_view_help": 0.006335072071013071,
+              "hard_ild_gain": 0.0009614856144926407,
+              "category_coverage_gain": 0.006445303126737656,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00021392075725625774
+            },
+            "request_mean_delta": {
+              "category_gain": 0.004552482710141281,
+              "long_view_gain": 0.0024851968226892234,
+              "ndcg_gain": 0.0014842905427389131,
+              "changed": 0.05930252669099903,
+              "prediction_loss": 0.00044599551747313767,
+              "violation": 0.0,
+              "long_view_harm": 0.00736280384834361,
+              "long_view_help": 0.009848000671032834,
+              "hard_ild_gain": 0.001569454743759259,
+              "category_coverage_gain": 0.010565797961218162,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0003177013859351815
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.4661671628406456,
+              "long_views": 0.6111279597637046,
+              "ndcg3": 0.6504856419077238,
+              "category_coverage": 1.7395045460048113
+            },
+            "mean_predicted_loss": 0.00044599551747313767,
+            "max_predicted_loss": 0.014999949815568193,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 79891,
+            "harmed_requests": 9919,
+            "helped_requests": 13267
+          },
+          "learned_dynamic/native": {
+            "user_macro_delta": {
+              "category_gain": 0.0023178749302243612,
+              "long_view_gain": 0.0011388677555570397,
+              "ndcg_gain": 0.0008699591624763662,
+              "changed": 0.028381309492776872,
+              "prediction_loss": 0.0001738614916842328,
+              "violation": 0.0,
+              "long_view_harm": 0.0040642215529222,
+              "long_view_help": 0.005203089308479222,
+              "hard_ild_gain": 0.0007767575846137178,
+              "category_coverage_gain": 0.005161370665246774,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00015702039352967929
+            },
+            "request_mean_delta": {
+              "category_gain": 0.003710722496004608,
+              "long_view_gain": 0.0019923142987150165,
+              "ndcg_gain": 0.0011744524804721758,
+              "changed": 0.04648980794654303,
+              "prediction_loss": 0.00027456898769496996,
+              "violation": 0.0,
+              "long_view_harm": 0.0059821389468495976,
+              "long_view_help": 0.007974453245564613,
+              "hard_ild_gain": 0.0012418561183868595,
+              "category_coverage_gain": 0.008297350682204344,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00023011081691566885
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.4656909786282567,
+              "long_views": 0.6108582007264001,
+              "ndcg3": 0.6502372340045685,
+              "category_coverage": 1.7382206135433202
+            },
+            "mean_predicted_loss": 0.00027456898769496996,
+            "max_predicted_loss": 0.014999193867216954,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 62630,
+            "harmed_requests": 8059,
+            "helped_requests": 10743
+          },
+          "novelty/matched": {
+            "user_macro_delta": {
+              "category_gain": 0.0024357920402012082,
+              "long_view_gain": -0.00014900574552813346,
+              "ndcg_gain": -7.713462953536776e-05,
+              "changed": 0.010834155007781466,
+              "prediction_loss": 6.146766600384226e-05,
+              "violation": 0.0,
+              "long_view_harm": 0.00203761265946325,
+              "long_view_help": 0.0018886069139351157,
+              "hard_ild_gain": 0.0016626106643484126,
+              "category_coverage_gain": 0.010834155007781466,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00012375873501651392
+            },
+            "request_mean_delta": {
+              "category_gain": 0.0032660890142869126,
+              "long_view_gain": -0.00040158049016573175,
+              "ndcg_gain": -0.0002148095494049101,
+              "changed": 0.018138670716617046,
+              "prediction_loss": 0.00010234155309441302,
+              "violation": 0.0,
+              "long_view_harm": 0.003113176664981662,
+              "long_view_help": 0.00271159617481593,
+              "hard_ild_gain": 0.0028134758832728275,
+              "category_coverage_gain": 0.018138670716617046,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00021823412959098916
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.4658088957382336,
+              "long_views": 0.6095703272253149,
+              "ndcg3": 0.6492901402125567,
+              "category_coverage": 1.743893397885855
+            },
+            "mean_predicted_loss": 0.00010234155309441302,
+            "max_predicted_loss": 0.011249419132252534,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 24436,
+            "harmed_requests": 4194,
+            "helped_requests": 3653
+          },
+          "mmr/matched": {
+            "user_macro_delta": {
+              "category_gain": 0.0020965245714859248,
+              "long_view_gain": -8.455048115145383e-05,
+              "ndcg_gain": -0.00011458510577439185,
+              "changed": 0.011725657065051987,
+              "prediction_loss": 6.593294689704423e-05,
+              "violation": 0.0,
+              "long_view_harm": 0.002118214777845915,
+              "long_view_help": 0.0020336642966944617,
+              "hard_ild_gain": 0.0019331528455329044,
+              "category_coverage_gain": 0.010903318188955848,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0002703559495311886
+            },
+            "request_mean_delta": {
+              "category_gain": 0.00272050369030944,
+              "long_view_gain": -0.0003681773070650701,
+              "ndcg_gain": -0.00019253738819070924,
+              "changed": 0.01943916797866947,
+              "prediction_loss": 0.00010919236024886123,
+              "violation": 0.0,
+              "long_view_harm": 0.003278707994569385,
+              "long_view_help": 0.0029105306875043145,
+              "hard_ild_gain": 0.0032386241748486237,
+              "category_coverage_gain": 0.018150547403941723,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0004260761577728836
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.46546962826951827,
+              "long_views": 0.6096347824896916,
+              "ndcg3": 0.6492526897363177,
+              "category_coverage": 1.7439625610670295
+            },
+            "mean_predicted_loss": 0.00010919236024886123,
+            "max_predicted_loss": 0.011249106212866598,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 26188,
+            "harmed_requests": 4417,
+            "helped_requests": 3921
+          },
+          "personal_budget/matched": {
+            "user_macro_delta": {
+              "category_gain": 0.002586431458438938,
+              "long_view_gain": -0.0002155904955187042,
+              "ndcg_gain": -6.851770252946606e-05,
+              "changed": 0.011501386797037013,
+              "prediction_loss": 7.188875831485447e-05,
+              "violation": 0.0,
+              "long_view_harm": 0.002220311338557456,
+              "long_view_help": 0.002004720843038752,
+              "hard_ild_gain": 0.001809479427916777,
+              "category_coverage_gain": 0.011290497174584102,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00023886064740672055
+            },
+            "request_mean_delta": {
+              "category_gain": 0.0034472084959882776,
+              "long_view_gain": -0.00040232278312352424,
+              "ndcg_gain": -0.00021756485076978305,
+              "changed": 0.018567716046221098,
+              "prediction_loss": 0.00011143997158715371,
+              "violation": 0.0,
+              "long_view_harm": 0.003302461369218744,
+              "long_view_help": 0.0029001385860952197,
+              "hard_ild_gain": 0.002942634857928713,
+              "category_coverage_gain": 0.01820028103211382,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.000372631064811825
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.4659595351564713,
+              "long_views": 0.6095037424753244,
+              "ndcg3": 0.6492987571395626,
+              "category_coverage": 1.7443497400526577
+            },
+            "mean_predicted_loss": 0.00011143997158715371,
+            "max_predicted_loss": 0.014997227354888702,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 25014,
+            "harmed_requests": 4449,
+            "helped_requests": 3907
+          },
+          "learned_fixed/matched": {
+            "user_macro_delta": {
+              "category_gain": 0.0019003373198490804,
+              "long_view_gain": 0.0008761477373048139,
+              "ndcg_gain": 0.0005859942154213927,
+              "changed": 0.00996129308158475,
+              "prediction_loss": 5.5577536418371595e-05,
+              "violation": 0.0,
+              "long_view_harm": 0.0013471613031973255,
+              "long_view_help": 0.0022233090405021443,
+              "hard_ild_gain": 0.0006885191132691536,
+              "category_coverage_gain": 0.0046188432078530526,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00014717713616042947
+            },
+            "request_mean_delta": {
+              "category_gain": 0.002583179493117831,
+              "long_view_gain": 0.0010399524338672646,
+              "ndcg_gain": 0.000616393268078946,
+              "changed": 0.016193863167200746,
+              "prediction_loss": 9.073129684867751e-05,
+              "violation": 0.0,
+              "long_view_harm": 0.002080647160692322,
+              "long_view_help": 0.0031205995945595864,
+              "hard_ild_gain": 0.0010836240028840867,
+              "category_coverage_gain": 0.0073717113638371206,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00020784202818189445
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.46527344101788143,
+              "long_views": 0.6105954807081478,
+              "ndcg3": 0.6499532690575135,
+              "category_coverage": 1.7376780860859267
+            },
+            "mean_predicted_loss": 9.073129684867751e-05,
+            "max_predicted_loss": 0.011249419132252534,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 21816,
+            "harmed_requests": 2803,
+            "helped_requests": 4204
+          }
+        }
+      }
+    },
+    "43": {
+      "eligible": {
+        "users": 19187,
+        "ndcg_users": 17903,
+        "requests": 663080,
+        "ndcg_requests": 439609,
+        "original_user_macro": {
+          "long_view_categories": 0.7393886413303353,
+          "long_views": 0.967676798818697,
+          "ndcg3": 0.6251484238186807,
+          "category_coverage": 2.2829111498792463,
+          "same_author_pairs": 0.0,
+          "known_author_pairs": 2.9852920758702615
+        },
+        "arms": {
+          "original/native": {
+            "user_macro_delta": {
+              "category_gain": 0.0,
+              "long_view_gain": 0.0,
+              "ndcg_gain": 0.0,
+              "changed": 0.0,
+              "prediction_loss": 0.0,
+              "violation": 0.0,
+              "long_view_harm": 0.0,
+              "long_view_help": 0.0,
+              "hard_ild_gain": 0.0,
+              "category_coverage_gain": 0.0,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0
+            },
+            "request_mean_delta": {
+              "category_gain": 0.0,
+              "long_view_gain": 0.0,
+              "ndcg_gain": 0.0,
+              "changed": 0.0,
+              "prediction_loss": 0.0,
+              "violation": 0.0,
+              "long_view_harm": 0.0,
+              "long_view_help": 0.0,
+              "hard_ild_gain": 0.0,
+              "category_coverage_gain": 0.0,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.7393886413303353,
+              "long_views": 0.967676798818697,
+              "ndcg3": 0.6251484238186807,
+              "category_coverage": 2.2829111498792463
+            },
+            "mean_predicted_loss": 0.0,
+            "max_predicted_loss": 0.0,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 0,
+            "harmed_requests": 0,
+            "helped_requests": 0
+          },
+          "novelty/native": {
+            "user_macro_delta": {
+              "category_gain": 0.012097296554127926,
+              "long_view_gain": -0.0010110008530714045,
+              "ndcg_gain": -0.0004111640053469655,
+              "changed": 0.053625293292607526,
+              "prediction_loss": 0.0003960277709513033,
+              "violation": 0.0,
+              "long_view_harm": 0.010282366548613975,
+              "long_view_help": 0.009271365695542568,
+              "hard_ild_gain": 0.008283212525538328,
+              "category_coverage_gain": 0.053625293292607526,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00044826708667508586
+            },
+            "request_mean_delta": {
+              "category_gain": 0.011712010617120107,
+              "long_view_gain": -0.0007721541895397237,
+              "ndcg_gain": -0.0003191527891274108,
+              "changed": 0.06011491826024009,
+              "prediction_loss": 0.0004467708114380234,
+              "violation": 0.0,
+              "long_view_harm": 0.01013301562405743,
+              "long_view_help": 0.009360861434517705,
+              "hard_ild_gain": 0.009257304297118976,
+              "category_coverage_gain": 0.06011491826024009,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0005399046872172287
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.7514859378844633,
+              "long_views": 0.9666657979656256,
+              "ndcg3": 0.6247372598133337,
+              "category_coverage": 2.3365364431718536
+            },
+            "mean_predicted_loss": 0.0004467708114380234,
+            "max_predicted_loss": 0.014999971640609273,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 39861,
+            "harmed_requests": 6719,
+            "helped_requests": 6207
+          },
+          "mmr/native": {
+            "user_macro_delta": {
+              "category_gain": 0.008316568783519978,
+              "long_view_gain": -0.0008226872962040161,
+              "ndcg_gain": -0.00032347719484650744,
+              "changed": 0.045847239655879495,
+              "prediction_loss": 0.00033832390091284673,
+              "violation": 0.0,
+              "long_view_harm": 0.008845431858701703,
+              "long_view_help": 0.008022744562497693,
+              "hard_ild_gain": 0.007593683025332907,
+              "category_coverage_gain": 0.04292421554857893,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0007778576897758061
+            },
+            "request_mean_delta": {
+              "category_gain": 0.007944742715811064,
+              "long_view_gain": -0.0005580020510345659,
+              "ndcg_gain": -0.00022824122433386137,
+              "changed": 0.050945587259455874,
+              "prediction_loss": 0.00037662586519333766,
+              "violation": 0.0,
+              "long_view_harm": 0.00849369608493696,
+              "long_view_help": 0.007935694033902395,
+              "hard_ild_gain": 0.00846818382900067,
+              "category_coverage_gain": 0.04774687820474151,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0008596247813235206
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.7477052101138553,
+              "long_views": 0.9668541115224929,
+              "ndcg3": 0.6248249466238343,
+              "category_coverage": 2.325835365427825
+            },
+            "mean_predicted_loss": 0.00037662586519333766,
+            "max_predicted_loss": 0.014999971640609273,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 33781,
+            "harmed_requests": 5632,
+            "helped_requests": 5262
+          },
+          "fixed_budget/native": {
+            "user_macro_delta": {
+              "category_gain": 0.011710253080423252,
+              "long_view_gain": -0.0010085650262015749,
+              "ndcg_gain": -0.0004461577252764633,
+              "changed": 0.05342817351137217,
+              "prediction_loss": 0.00039536072396522624,
+              "violation": 0.0,
+              "long_view_harm": 0.010309515391463128,
+              "long_view_help": 0.009300950365261556,
+              "hard_ild_gain": 0.008392245662006123,
+              "category_coverage_gain": 0.0523548397967093,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0008823001697012516
+            },
+            "request_mean_delta": {
+              "category_gain": 0.011187187066417326,
+              "long_view_gain": -0.0007570730530252759,
+              "ndcg_gain": -0.00032526980330134904,
+              "changed": 0.05965795982385232,
+              "prediction_loss": 0.0004435613183335478,
+              "violation": 0.0,
+              "long_view_harm": 0.010069674850696748,
+              "long_view_help": 0.009312601797671472,
+              "hard_ild_gain": 0.009379712855161239,
+              "category_coverage_gain": 0.05855251251734331,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0009169331000784219
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.7510988944107586,
+              "long_views": 0.9666682337924953,
+              "ndcg3": 0.6247022660934043,
+              "category_coverage": 2.3352659896759556
+            },
+            "mean_predicted_loss": 0.0004435613183335478,
+            "max_predicted_loss": 0.014999971640609273,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 39558,
+            "harmed_requests": 6677,
+            "helped_requests": 6175
+          },
+          "personal_budget/native": {
+            "user_macro_delta": {
+              "category_gain": 0.010097445587627516,
+              "long_view_gain": -0.0006075406255362421,
+              "ndcg_gain": -0.00022454012811711234,
+              "changed": 0.04308765331670944,
+              "prediction_loss": 0.000264926791603144,
+              "violation": 0.0,
+              "long_view_harm": 0.008409940980557973,
+              "long_view_help": 0.007802400355021738,
+              "hard_ild_gain": 0.006775421458291192,
+              "category_coverage_gain": 0.04212687707381326,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.000751693398251016
+            },
+            "request_mean_delta": {
+              "category_gain": 0.009378958798335042,
+              "long_view_gain": -0.0005489533691258973,
+              "ndcg_gain": -0.00022037024753582184,
+              "changed": 0.046665560716655605,
+              "prediction_loss": 0.00027943109206908577,
+              "violation": 0.0,
+              "long_view_harm": 0.00813928937684744,
+              "long_view_help": 0.007590336007721542,
+              "hard_ild_gain": 0.00733998914158197,
+              "category_coverage_gain": 0.045742595161971406,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0007329432346021596
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.7494860869179628,
+              "long_views": 0.9670692581931607,
+              "ndcg3": 0.6249238836905636,
+              "category_coverage": 2.3250380269530595
+            },
+            "mean_predicted_loss": 0.00027943109206908577,
+            "max_predicted_loss": 0.014999935911583771,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 30943,
+            "harmed_requests": 5397,
+            "helped_requests": 5033
+          },
+          "continued_bce/native": {
+            "user_macro_delta": {
+              "category_gain": 0.003408406510478732,
+              "long_view_gain": -0.0005851275249965687,
+              "ndcg_gain": -0.0007320316410935713,
+              "changed": 0.17092153913184147,
+              "prediction_loss": 0.0006235375979442276,
+              "violation": 0.0043927490681964585,
+              "long_view_harm": 0.01103139094667858,
+              "long_view_help": 0.01044697325781864,
+              "hard_ild_gain": 0.0016294819402625318,
+              "category_coverage_gain": 0.012280271014386234,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00012068744254575584
+            },
+            "request_mean_delta": {
+              "category_gain": 0.003173071122639802,
+              "long_view_gain": -0.0002774929118658382,
+              "ndcg_gain": -0.0004281299673248647,
+              "changed": 0.1827170175544429,
+              "prediction_loss": 0.0006790007583004435,
+              "violation": 0.0045137841587742054,
+              "long_view_harm": 0.01092628340471738,
+              "long_view_help": 0.010647282379200096,
+              "hard_ild_gain": 0.0017447618185839932,
+              "category_coverage_gain": 0.013114556312963745,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0002232008204138264
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.742797047840814,
+              "long_views": 0.9670916712937003,
+              "ndcg3": 0.6244163921775872,
+              "category_coverage": 2.2951914208936324
+            },
+            "mean_predicted_loss": 0.0006790007583004435,
+            "max_predicted_loss": 0.06610082723247222,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 2993,
+            "changed_requests": 121156,
+            "harmed_requests": 7245,
+            "helped_requests": 7060
+          },
+          "ddt/native": {
+            "user_macro_delta": {
+              "category_gain": 0.004398765417123695,
+              "long_view_gain": -0.0006576453244791081,
+              "ndcg_gain": -0.0007224579155291566,
+              "changed": 0.1859941884098534,
+              "prediction_loss": 0.0007398618426210599,
+              "violation": 0.006316580315349009,
+              "long_view_harm": 0.012102993101298377,
+              "long_view_help": 0.011445080388793697,
+              "hard_ild_gain": 0.0020854145457895787,
+              "category_coverage_gain": 0.015641216718682408,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0001634306629564463
+            },
+            "request_mean_delta": {
+              "category_gain": 0.004035712131266213,
+              "long_view_gain": -0.0006258671653495807,
+              "ndcg_gain": -0.0006790705373839472,
+              "changed": 0.19843759425710322,
+              "prediction_loss": 0.0008040996827486565,
+              "violation": 0.006558786270133317,
+              "long_view_harm": 0.012122217530313084,
+              "long_view_help": 0.01149182602400917,
+              "hard_ild_gain": 0.0023481329552995523,
+              "category_coverage_gain": 0.01766302708572118,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00030162273028895456
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.743787406747459,
+              "long_views": 0.9670191534942179,
+              "ndcg3": 0.6244259659031516,
+              "category_coverage": 2.298552366597929
+            },
+            "mean_predicted_loss": 0.0008040996827486565,
+            "max_predicted_loss": 0.06610082723247222,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 4349,
+            "changed_requests": 131580,
+            "harmed_requests": 8038,
+            "helped_requests": 7620
+          },
+          "learned_fixed/native": {
+            "user_macro_delta": {
+              "category_gain": 0.010996836697434923,
+              "long_view_gain": 0.0053970833694344965,
+              "ndcg_gain": 0.0026318647521201065,
+              "changed": 0.10339931485088506,
+              "prediction_loss": 0.000735597508288884,
+              "violation": 0.0,
+              "long_view_harm": 0.013688473646827555,
+              "long_view_help": 0.019085557016261964,
+              "hard_ild_gain": 0.0031616405295035966,
+              "category_coverage_gain": 0.02140120547523975,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00044024482446708
+            },
+            "request_mean_delta": {
+              "category_gain": 0.010523617059781625,
+              "long_view_gain": 0.005056705073294324,
+              "ndcg_gain": 0.002767652553236321,
+              "changed": 0.11650027146045726,
+              "prediction_loss": 0.0008369567688576458,
+              "violation": 0.0,
+              "long_view_harm": 0.014346685166194124,
+              "long_view_help": 0.01940339023948845,
+              "hard_ild_gain": 0.0034271882729082085,
+              "category_coverage_gain": 0.023559751462870242,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0005037099595825541
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.7503854780277702,
+              "long_views": 0.9730738821881314,
+              "ndcg3": 0.6277802885708008,
+              "category_coverage": 2.304312355354486
+            },
+            "mean_predicted_loss": 0.0008369567688576458,
+            "max_predicted_loss": 0.014999939823742533,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 77249,
+            "harmed_requests": 9513,
+            "helped_requests": 12866
+          },
+          "learned_dynamic/native": {
+            "user_macro_delta": {
+              "category_gain": 0.009340823106373497,
+              "long_view_gain": 0.004454274441180357,
+              "ndcg_gain": 0.0021134249426005194,
+              "changed": 0.08529513304321247,
+              "prediction_loss": 0.0004959812903089023,
+              "violation": 0.0,
+              "long_view_harm": 0.01164956969654169,
+              "long_view_help": 0.016103844137721996,
+              "hard_ild_gain": 0.0026724979432577547,
+              "category_coverage_gain": 0.018035287332041926,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0003945324745734709
+            },
+            "request_mean_delta": {
+              "category_gain": 0.00866411292755022,
+              "long_view_gain": 0.003975387585208421,
+              "ndcg_gain": 0.0021590615795397633,
+              "changed": 0.09390722084816312,
+              "prediction_loss": 0.0005372364850919312,
+              "violation": 0.0,
+              "long_view_harm": 0.012075466007118297,
+              "long_view_help": 0.01605085359232672,
+              "hard_ild_gain": 0.002773421005007018,
+              "category_coverage_gain": 0.019036918622187367,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0004041744585871991
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.7487294644367088,
+              "long_views": 0.9721310732598774,
+              "ndcg3": 0.6272618487612812,
+              "category_coverage": 2.300946437211288
+            },
+            "mean_predicted_loss": 0.0005372364850919312,
+            "max_predicted_loss": 0.014999935911583771,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 62268,
+            "harmed_requests": 8007,
+            "helped_requests": 10643
+          },
+          "novelty/matched": {
+            "user_macro_delta": {
+              "category_gain": 0.007471954904079152,
+              "long_view_gain": -0.000322243074072194,
+              "ndcg_gain": -0.00011987222836920004,
+              "changed": 0.032707021609925654,
+              "prediction_loss": 0.00018210947367506788,
+              "violation": 0.0,
+              "long_view_harm": 0.006103740752444026,
+              "long_view_help": 0.005781497678371833,
+              "hard_ild_gain": 0.005075147051073621,
+              "category_coverage_gain": 0.032707021609925654,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00018770081791906002
+            },
+            "request_mean_delta": {
+              "category_gain": 0.007159015503408337,
+              "long_view_gain": -0.0002669361163057248,
+              "ndcg_gain": -0.00010630898261637282,
+              "changed": 0.03622036556674911,
+              "prediction_loss": 0.0002018021117783331,
+              "violation": 0.0,
+              "long_view_harm": 0.0060279302648247575,
+              "long_view_help": 0.005760994148519032,
+              "hard_ild_gain": 0.005592713800245085,
+              "category_coverage_gain": 0.03622036556674911,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00030162273028895456
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.7468605962344145,
+              "long_views": 0.9673545557446247,
+              "ndcg3": 0.6250285515903116,
+              "category_coverage": 2.315618171489172
+            },
+            "mean_predicted_loss": 0.0002018021117783331,
+            "max_predicted_loss": 0.011249905167643853,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 24017,
+            "harmed_requests": 3997,
+            "helped_requests": 3820
+          },
+          "mmr/matched": {
+            "user_macro_delta": {
+              "category_gain": 0.006647723437815688,
+              "long_view_gain": -0.00018575338162375195,
+              "ndcg_gain": 3.8048420832768826e-05,
+              "changed": 0.03491059114035559,
+              "prediction_loss": 0.00019430038438738749,
+              "violation": 0.0,
+              "long_view_harm": 0.006549744258622184,
+              "long_view_help": 0.006363990876998429,
+              "hard_ild_gain": 0.005783574730456722,
+              "category_coverage_gain": 0.03261582857591622,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0005494611088101818
+            },
+            "request_mean_delta": {
+              "category_gain": 0.006091271038185438,
+              "long_view_gain": -0.0001900223200820414,
+              "ndcg_gain": -5.850910232515063e-05,
+              "changed": 0.03864692043192375,
+              "prediction_loss": 0.0002145575485262464,
+              "violation": 0.0,
+              "long_view_harm": 0.006359715268142607,
+              "long_view_help": 0.006169692948060566,
+              "hard_ild_gain": 0.006396538376465291,
+              "category_coverage_gain": 0.03605296495143874,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0006213428243952464
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.746036364768151,
+              "long_views": 0.9674910454370732,
+              "ndcg3": 0.6251864722395135,
+              "category_coverage": 2.3155269784551624
+            },
+            "mean_predicted_loss": 0.0002145575485262464,
+            "max_predicted_loss": 0.011249905167643853,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 25626,
+            "harmed_requests": 4217,
+            "helped_requests": 4091
+          },
+          "personal_budget/matched": {
+            "user_macro_delta": {
+              "category_gain": 0.007881300602358204,
+              "long_view_gain": -0.0006337454440516861,
+              "ndcg_gain": -0.00028582561970076317,
+              "changed": 0.03470892525821819,
+              "prediction_loss": 0.00021427385156579925,
+              "violation": 0.0,
+              "long_view_harm": 0.006838632871469973,
+              "long_view_help": 0.006204887427418284,
+              "hard_ild_gain": 0.005478505854034838,
+              "category_coverage_gain": 0.03388628725200086,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0006249474574694337
+            },
+            "request_mean_delta": {
+              "category_gain": 0.007499849188634855,
+              "long_view_gain": -0.00039814200398142005,
+              "ndcg_gain": -0.0001603498006582548,
+              "changed": 0.037355975146287024,
+              "prediction_loss": 0.00022387847183452756,
+              "violation": 0.0,
+              "long_view_harm": 0.006486396814863968,
+              "long_view_help": 0.006088254810882548,
+              "hard_ild_gain": 0.00589383382598358,
+              "category_coverage_gain": 0.03661850757073053,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0005791156421547928
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.7472699419326936,
+              "long_views": 0.9670430533746452,
+              "ndcg3": 0.6248625981989799,
+              "category_coverage": 2.316797437131247
+            },
+            "mean_predicted_loss": 0.00022387847183452756,
+            "max_predicted_loss": 0.014999935911583771,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 24770,
+            "harmed_requests": 4301,
+            "helped_requests": 4037
+          },
+          "learned_fixed/matched": {
+            "user_macro_delta": {
+              "category_gain": 0.00669022772680057,
+              "long_view_gain": 0.0023241585497958345,
+              "ndcg_gain": 0.001063488305571708,
+              "changed": 0.032486582977577505,
+              "prediction_loss": 0.00017391502210990792,
+              "violation": 0.0,
+              "long_view_harm": 0.004373183240947254,
+              "long_view_help": 0.006697341790743093,
+              "hard_ild_gain": 0.0021905585249971295,
+              "category_coverage_gain": 0.015150267113387687,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00028526405229866326
+            },
+            "request_mean_delta": {
+              "category_gain": 0.006325028654159378,
+              "long_view_gain": 0.002105326657416903,
+              "ndcg_gain": 0.0011136158235047686,
+              "changed": 0.03528231887555046,
+              "prediction_loss": 0.0001909498787184036,
+              "violation": 0.0,
+              "long_view_harm": 0.004669119864873017,
+              "long_view_help": 0.00677444652228992,
+              "hard_ild_gain": 0.002274612414791632,
+              "category_coverage_gain": 0.016148880979670627,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0003498823671351873
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.7460788690571359,
+              "long_views": 0.9700009573684928,
+              "ndcg3": 0.6262119121242524,
+              "category_coverage": 2.298061416992634
+            },
+            "mean_predicted_loss": 0.0001909498787184036,
+            "max_predicted_loss": 0.011249267869934281,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 23395,
+            "harmed_requests": 3096,
+            "helped_requests": 4492
+          }
+        }
+      },
+      "all_requests": {
+        "users": 26579,
+        "ndcg_users": 21016,
+        "requests": 1347177,
+        "ndcg_requests": 797383,
+        "original_user_macro": {
+          "long_view_categories": 0.4634071616531193,
+          "long_views": 0.6104274552609401,
+          "ndcg3": 0.6502657381174226,
+          "category_coverage": 1.7297018626746061,
+          "same_author_pairs": 0.0,
+          "known_author_pairs": 1.8136888172330914
+        },
+        "arms": {
+          "original/native": {
+            "user_macro_delta": {
+              "category_gain": 0.0,
+              "long_view_gain": 0.0,
+              "ndcg_gain": 0.0,
+              "changed": 0.0,
+              "prediction_loss": 0.0,
+              "violation": 0.0,
+              "long_view_harm": 0.0,
+              "long_view_help": 0.0,
+              "hard_ild_gain": 0.0,
+              "category_coverage_gain": 0.0,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0
+            },
+            "request_mean_delta": {
+              "category_gain": 0.0,
+              "long_view_gain": 0.0,
+              "ndcg_gain": 0.0,
+              "changed": 0.0,
+              "prediction_loss": 0.0,
+              "violation": 0.0,
+              "long_view_harm": 0.0,
+              "long_view_help": 0.0,
+              "hard_ild_gain": 0.0,
+              "category_coverage_gain": 0.0,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.4634071616531193,
+              "long_views": 0.6104274552609401,
+              "ndcg3": 0.6502657381174226,
+              "category_coverage": 1.7297018626746061
+            },
+            "mean_predicted_loss": 0.0,
+            "max_predicted_loss": 0.0,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 0,
+            "harmed_requests": 0,
+            "helped_requests": 0
+          },
+          "novelty/native": {
+            "user_macro_delta": {
+              "category_gain": 0.003976320480242797,
+              "long_view_gain": -0.0004033611953534582,
+              "ndcg_gain": -0.00021844731516961057,
+              "changed": 0.018161401261431197,
+              "prediction_loss": 0.00013542301184862342,
+              "violation": 0.0,
+              "long_view_harm": 0.0034664326415891557,
+              "long_view_help": 0.0030630714462357017,
+              "hard_ild_gain": 0.0028066577092197426,
+              "category_coverage_gain": 0.018161401261431197,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00015929482548751478
+            },
+            "request_mean_delta": {
+              "category_gain": 0.005764647110216401,
+              "long_view_gain": -0.00038005399438974984,
+              "ndcg_gain": -0.00017595363642755355,
+              "changed": 0.02958853959056605,
+              "prediction_loss": 0.00021990042113866594,
+              "violation": 0.0,
+              "long_view_harm": 0.004987466383407674,
+              "long_view_help": 0.004607412389017924,
+              "hard_ild_gain": 0.0045564416059164095,
+              "category_coverage_gain": 0.02958853959056605,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0002657408788897079
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.4673834821333621,
+              "long_views": 0.6100240940655867,
+              "ndcg3": 0.650047290802253,
+              "category_coverage": 1.7478632639360374
+            },
+            "mean_predicted_loss": 0.00021990042113866594,
+            "max_predicted_loss": 0.014999971640609273,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 39861,
+            "harmed_requests": 6719,
+            "helped_requests": 6207
+          },
+          "mmr/native": {
+            "user_macro_delta": {
+              "category_gain": 0.00275415967079103,
+              "long_view_gain": -0.00032223337798785554,
+              "ndcg_gain": -0.00018071243272965514,
+              "changed": 0.015494420512374384,
+              "prediction_loss": 0.00011547418210125504,
+              "violation": 0.0,
+              "long_view_harm": 0.0029690631311958867,
+              "long_view_help": 0.0026468297532080323,
+              "hard_ild_gain": 0.002566058320644557,
+              "category_coverage_gain": 0.014528433567679353,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00024022329563502828
+            },
+            "request_mean_delta": {
+              "category_gain": 0.003910399301650785,
+              "long_view_gain": -0.00027464839438321766,
+              "ndcg_gain": -0.00012583275087151903,
+              "changed": 0.025075398407187772,
+              "prediction_loss": 0.00018537510564120257,
+              "violation": 0.0,
+              "long_view_harm": 0.004180593938287248,
+              "long_view_help": 0.0039059455439040304,
+              "hard_ild_gain": 0.004168036815751579,
+              "category_coverage_gain": 0.02350099504370992,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00042310698594171366
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.4661613213239103,
+              "long_views": 0.6101052218829522,
+              "ndcg3": 0.650085025684693,
+              "category_coverage": 1.7442302962422855
+            },
+            "mean_predicted_loss": 0.00018537510564120257,
+            "max_predicted_loss": 0.014999971640609273,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 33781,
+            "harmed_requests": 5632,
+            "helped_requests": 5262
+          },
+          "fixed_budget/native": {
+            "user_macro_delta": {
+              "category_gain": 0.0038429684259726387,
+              "long_view_gain": -0.0004043196173763659,
+              "ndcg_gain": -0.00022056044920690184,
+              "changed": 0.01809265756048617,
+              "prediction_loss": 0.00013512279744815764,
+              "violation": 0.0,
+              "long_view_harm": 0.0034668162151522464,
+              "long_view_help": 0.0030624965977758835,
+              "hard_ild_gain": 0.0028402008466683745,
+              "category_coverage_gain": 0.017773045261764656,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00026656506240624133
+            },
+            "request_mean_delta": {
+              "category_gain": 0.005506329160904618,
+              "long_view_gain": -0.000372631064811825,
+              "ndcg_gain": -0.00017932603649626686,
+              "changed": 0.02936362482435493,
+              "prediction_loss": 0.00021832070987005337,
+              "violation": 0.0,
+              "long_view_harm": 0.00495629007918039,
+              "long_view_help": 0.004583659014368565,
+              "hard_ild_gain": 0.004616691050990563,
+              "category_coverage_gain": 0.02881952408629304,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0004513141183378279
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.46725013007909194,
+              "long_views": 0.6100231356435637,
+              "ndcg3": 0.6500451776682157,
+              "category_coverage": 1.7474749079363707
+            },
+            "mean_predicted_loss": 0.00021832070987005337,
+            "max_predicted_loss": 0.014999971640609273,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 39558,
+            "harmed_requests": 6677,
+            "helped_requests": 6175
+          },
+          "personal_budget/native": {
+            "user_macro_delta": {
+              "category_gain": 0.0033013963400102546,
+              "long_view_gain": -0.00023578036306763674,
+              "ndcg_gain": -0.0001279753674209045,
+              "changed": 0.014522704417127412,
+              "prediction_loss": 8.969784293716762e-05,
+              "violation": 0.0,
+              "long_view_harm": 0.0027806099428262085,
+              "long_view_help": 0.002544829579758572,
+              "hard_ild_gain": 0.0022820656053257043,
+              "category_coverage_gain": 0.014247657273775518,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00021363975771121854
+            },
+            "request_mean_delta": {
+              "category_gain": 0.004616319904511434,
+              "long_view_gain": -0.00027019463663646275,
+              "ndcg_gain": -0.00012149336535764508,
+              "changed": 0.022968770992972714,
+              "prediction_loss": 0.0001375358757825953,
+              "violation": 0.0,
+              "long_view_harm": 0.004006155093206015,
+              "long_view_help": 0.0037359604565695525,
+              "hard_ild_gain": 0.003612739825576129,
+              "category_coverage_gain": 0.022514487702803714,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00036075437748714535
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.46670855799312955,
+              "long_views": 0.6101916748978725,
+              "ndcg3": 0.6501377627500017,
+              "category_coverage": 1.7439495199483817
+            },
+            "mean_predicted_loss": 0.0001375358757825953,
+            "max_predicted_loss": 0.014999935911583771,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 30943,
+            "harmed_requests": 5397,
+            "helped_requests": 5033
+          },
+          "continued_bce/native": {
+            "user_macro_delta": {
+              "category_gain": 0.0010267106683393848,
+              "long_view_gain": -0.0002467309315007668,
+              "ndcg_gain": -0.00038618560001527937,
+              "changed": 0.054785600927157736,
+              "prediction_loss": 0.00019793015798339896,
+              "violation": 0.0013819083673263484,
+              "long_view_harm": 0.0036156966232374827,
+              "long_view_help": 0.003369255752954022,
+              "hard_ild_gain": 0.0005498466289493189,
+              "category_coverage_gain": 0.004078990990500374,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 4.137846069762835e-05
+            },
+            "request_mean_delta": {
+              "category_gain": 0.0015617843831953783,
+              "long_view_gain": -0.00013658190423381634,
+              "ndcg_gain": -0.0002360343609102733,
+              "changed": 0.08993324559430572,
+              "prediction_loss": 0.00033420391144879853,
+              "violation": 0.002221682822672893,
+              "long_view_harm": 0.0053779124792065185,
+              "long_view_help": 0.00524058828201491,
+              "hard_ild_gain": 0.0008587710944194224,
+              "category_coverage_gain": 0.006454979560963407,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00010985935775328706
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.46443387232145866,
+              "long_views": 0.6101807243294394,
+              "ndcg3": 0.6498795525174074,
+              "category_coverage": 1.7337808536651065
+            },
+            "mean_predicted_loss": 0.00033420391144879853,
+            "max_predicted_loss": 0.06610082723247222,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 2993,
+            "changed_requests": 121156,
+            "harmed_requests": 7245,
+            "helped_requests": 7060
+          },
+          "ddt/native": {
+            "user_macro_delta": {
+              "category_gain": 0.001384629659121491,
+              "long_view_gain": -0.00024866919557363495,
+              "ndcg_gain": -0.0003563646075600856,
+              "changed": 0.059815619590765486,
+              "prediction_loss": 0.00023540279598795953,
+              "violation": 0.001975617158760596,
+              "long_view_harm": 0.0039419894353187,
+              "long_view_help": 0.003693177516945633,
+              "hard_ild_gain": 0.0007108880299771819,
+              "category_coverage_gain": 0.005275186614052922,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 5.202740440753258e-05
+            },
+            "request_mean_delta": {
+              "category_gain": 0.001986375955052677,
+              "long_view_gain": -0.00030805157748387923,
+              "ndcg_gain": -0.00037438159563073155,
+              "changed": 0.09767090738633454,
+              "prediction_loss": 0.0003957775538306987,
+              "violation": 0.003228232073439496,
+              "long_view_harm": 0.005966550794735955,
+              "long_view_help": 0.005656272338378699,
+              "hard_ild_gain": 0.001155750135282912,
+              "category_coverage_gain": 0.008693735121665528,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00014845859155849603
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.4647917913122408,
+              "long_views": 0.6101787860653665,
+              "ndcg3": 0.6499093735098626,
+              "category_coverage": 1.7349770492886591
+            },
+            "mean_predicted_loss": 0.0003957775538306987,
+            "max_predicted_loss": 0.06610082723247222,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 4349,
+            "changed_requests": 131580,
+            "harmed_requests": 8038,
+            "helped_requests": 7620
+          },
+          "learned_fixed/native": {
+            "user_macro_delta": {
+              "category_gain": 0.0034536817364666057,
+              "long_view_gain": 0.0015714311427137543,
+              "ndcg_gain": 0.0012176178548970094,
+              "changed": 0.03374114650966946,
+              "prediction_loss": 0.00024241509599402057,
+              "violation": 0.0,
+              "long_view_harm": 0.00457418887661863,
+              "long_view_help": 0.006145620019332372,
+              "hard_ild_gain": 0.001042536089574362,
+              "category_coverage_gain": 0.007156499078434282,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0001406455937173412
+            },
+            "request_mean_delta": {
+              "category_gain": 0.0051797202594759265,
+              "long_view_gain": 0.002488908287478186,
+              "ndcg_gain": 0.001525847643197392,
+              "changed": 0.0573413886965113,
+              "prediction_loss": 0.00041194979894559344,
+              "violation": 0.0,
+              "long_view_harm": 0.007061432907479863,
+              "long_view_help": 0.00955034119495805,
+              "hard_ild_gain": 0.0016868607465833924,
+              "category_coverage_gain": 0.011596100586634125,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00024792584790268835
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.4668608433895859,
+              "long_views": 0.6119988864036539,
+              "ndcg3": 0.6514833559723197,
+              "category_coverage": 1.7368583617530404
+            },
+            "mean_predicted_loss": 0.00041194979894559344,
+            "max_predicted_loss": 0.014999939823742533,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 77249,
+            "harmed_requests": 9513,
+            "helped_requests": 12866
+          },
+          "learned_dynamic/native": {
+            "user_macro_delta": {
+              "category_gain": 0.00300725313070054,
+              "long_view_gain": 0.0013785121026234288,
+              "ndcg_gain": 0.0009710918329397559,
+              "changed": 0.027914079305045744,
+              "prediction_loss": 0.00016471149364005697,
+              "violation": 0.0,
+              "long_view_harm": 0.003845286287773448,
+              "long_view_help": 0.005223798390396882,
+              "hard_ild_gain": 0.0008699778265729307,
+              "category_coverage_gain": 0.005958948975567296,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00012253484287320143
+            },
+            "request_mean_delta": {
+              "category_gain": 0.004264473042517799,
+              "long_view_gain": 0.0019566842367409777,
+              "ndcg_gain": 0.0011903224697791348,
+              "changed": 0.046221097895822155,
+              "prediction_loss": 0.00026442759083235366,
+              "violation": 0.0,
+              "long_view_harm": 0.005943539713044389,
+              "long_view_help": 0.007900223949785366,
+              "hard_ild_gain": 0.0013650767493804106,
+              "category_coverage_gain": 0.009369964006214477,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00019893451268838467
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.46641441478381984,
+              "long_views": 0.6118059673635635,
+              "ndcg3": 0.6512368299503624,
+              "category_coverage": 1.7356608116501735
+            },
+            "mean_predicted_loss": 0.00026442759083235366,
+            "max_predicted_loss": 0.014999935911583771,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 62268,
+            "harmed_requests": 8007,
+            "helped_requests": 10643
+          },
+          "novelty/matched": {
+            "user_macro_delta": {
+              "category_gain": 0.0024970757905904135,
+              "long_view_gain": -5.8288108682501714e-05,
+              "ndcg_gain": -4.473426542199777e-05,
+              "changed": 0.01091690378218005,
+              "prediction_loss": 6.0701797092642596e-05,
+              "violation": 0.0,
+              "long_view_harm": 0.001964966850062386,
+              "long_view_help": 0.0019066787413798865,
+              "hard_ild_gain": 0.001694772935369935,
+              "category_coverage_gain": 0.01091690378218005,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 6.500345529879529e-05
+            },
+            "request_mean_delta": {
+              "category_gain": 0.003523664670640903,
+              "long_view_gain": -0.000131385853529269,
+              "ndcg_gain": -5.860970893410198e-05,
+              "changed": 0.017827649967301996,
+              "prediction_loss": 9.932692161310437e-05,
+              "violation": 0.0,
+              "long_view_harm": 0.0029669449522965433,
+              "long_view_help": 0.002835559098767274,
+              "hard_ild_gain": 0.002752731576226814,
+              "category_coverage_gain": 0.017827649967301996,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00014845859155849603
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.4659042374437097,
+              "long_views": 0.6103691671522576,
+              "ndcg3": 0.6502210038520007,
+              "category_coverage": 1.7406187664567863
+            },
+            "mean_predicted_loss": 9.932692161310437e-05,
+            "max_predicted_loss": 0.011249905167643853,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 24017,
+            "harmed_requests": 3997,
+            "helped_requests": 3820
+          },
+          "mmr/matched": {
+            "user_macro_delta": {
+              "category_gain": 0.0022130229791896827,
+              "long_view_gain": -4.348393793864149e-05,
+              "ndcg_gain": -7.281584801091697e-06,
+              "changed": 0.011641657249810446,
+              "prediction_loss": 6.454190626054436e-05,
+              "violation": 0.0,
+              "long_view_harm": 0.0021244810608948526,
+              "long_view_help": 0.002080997122956211,
+              "hard_ild_gain": 0.0019285274459636293,
+              "category_coverage_gain": 0.010893287341235298,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0001518671786650693
+            },
+            "request_mean_delta": {
+              "category_gain": 0.002998121256523827,
+              "long_view_gain": -9.35289126818525e-05,
+              "ndcg_gain": -3.2256930438769255e-05,
+              "changed": 0.019021999336390094,
+              "prediction_loss": 0.00010560514266260741,
+              "violation": 0.0,
+              "long_view_harm": 0.003130249403010889,
+              "long_view_help": 0.003036720490329036,
+              "hard_ild_gain": 0.003148373722730276,
+              "category_coverage_gain": 0.01774525544898703,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0003058246986105018
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.465620184632309,
+              "long_views": 0.6103839713230015,
+              "ndcg3": 0.6502584565326215,
+              "category_coverage": 1.7405951500158414
+            },
+            "mean_predicted_loss": 0.00010560514266260741,
+            "max_predicted_loss": 0.011249905167643853,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 25626,
+            "harmed_requests": 4217,
+            "helped_requests": 4091
+          },
+          "personal_budget/matched": {
+            "user_macro_delta": {
+              "category_gain": 0.002598559811284426,
+              "long_view_gain": -0.000201865717263687,
+              "ndcg_gain": -0.00013306930370483177,
+              "changed": 0.011674172954678638,
+              "prediction_loss": 7.240876524721048e-05,
+              "violation": 0.0,
+              "long_view_harm": 0.00223023687248902,
+              "long_view_help": 0.002028371155225332,
+              "hard_ild_gain": 0.0018418896791028896,
+              "category_coverage_gain": 0.01144215661949586,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00017212480263336755
+            },
+            "request_mean_delta": {
+              "category_gain": 0.0036914228791020036,
+              "long_view_gain": -0.00019596534085721475,
+              "ndcg_gain": -8.840320839242212e-05,
+              "changed": 0.01838659656451973,
+              "prediction_loss": 0.00011019289752128973,
+              "violation": 0.0,
+              "long_view_harm": 0.003192602011465457,
+              "long_view_help": 0.002996636670608242,
+              "hard_ild_gain": 0.0029009427367993907,
+              "category_coverage_gain": 0.01802361530815921,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0002850404957923124
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.4660057214644037,
+              "long_views": 0.6102255895436764,
+              "ndcg3": 0.6501326688137178,
+              "category_coverage": 1.741144019294102
+            },
+            "mean_predicted_loss": 0.00011019289752128973,
+            "max_predicted_loss": 0.014999935911583771,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 24770,
+            "harmed_requests": 4301,
+            "helped_requests": 4037
+          },
+          "learned_fixed/matched": {
+            "user_macro_delta": {
+              "category_gain": 0.002195925762947852,
+              "long_view_gain": 0.0007470508843314658,
+              "ndcg_gain": 0.0005293044816836393,
+              "changed": 0.010612163409519267,
+              "prediction_loss": 5.7210375871775886e-05,
+              "violation": 0.0,
+              "long_view_harm": 0.0014391798824575342,
+              "long_view_help": 0.00218623076678901,
+              "hard_ild_gain": 0.0007364645542329696,
+              "category_coverage_gain": 0.00513696119152618,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 8.499638365185075e-05
+            },
+            "request_mean_delta": {
+              "category_gain": 0.003113176664981662,
+              "long_view_gain": 0.0010362409690783023,
+              "ndcg_gain": 0.0006139528163443512,
+              "changed": 0.01736594374755507,
+              "prediction_loss": 9.398545668505256e-05,
+              "violation": 0.0,
+              "long_view_harm": 0.0022981389973255185,
+              "long_view_help": 0.003334379966403821,
+              "hard_ild_gain": 0.0011195633535905345,
+              "category_coverage_gain": 0.007948472992041877,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0001722119662078554
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.46560308741606715,
+              "long_views": 0.6111745061452716,
+              "ndcg3": 0.6507950425991063,
+              "category_coverage": 1.7348388238661323
+            },
+            "mean_predicted_loss": 9.398545668505256e-05,
+            "max_predicted_loss": 0.011249267869934281,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 23395,
+            "harmed_requests": 3096,
+            "helped_requests": 4492
+          }
+        }
+      }
+    },
+    "44": {
+      "eligible": {
+        "users": 19187,
+        "ndcg_users": 17903,
+        "requests": 663080,
+        "ndcg_requests": 439609,
+        "original_user_macro": {
+          "long_view_categories": 0.7377465093987604,
+          "long_views": 0.9649744658791994,
+          "ndcg3": 0.6232475876989393,
+          "category_coverage": 2.2881249640148984,
+          "same_author_pairs": 0.0,
+          "known_author_pairs": 2.9862364045517635
+        },
+        "arms": {
+          "original/native": {
+            "user_macro_delta": {
+              "category_gain": 0.0,
+              "long_view_gain": 0.0,
+              "ndcg_gain": 0.0,
+              "changed": 0.0,
+              "prediction_loss": 0.0,
+              "violation": 0.0,
+              "long_view_harm": 0.0,
+              "long_view_help": 0.0,
+              "hard_ild_gain": 0.0,
+              "category_coverage_gain": 0.0,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0
+            },
+            "request_mean_delta": {
+              "category_gain": 0.0,
+              "long_view_gain": 0.0,
+              "ndcg_gain": 0.0,
+              "changed": 0.0,
+              "prediction_loss": 0.0,
+              "violation": 0.0,
+              "long_view_harm": 0.0,
+              "long_view_help": 0.0,
+              "hard_ild_gain": 0.0,
+              "category_coverage_gain": 0.0,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.7377465093987604,
+              "long_views": 0.9649744658791994,
+              "ndcg3": 0.6232475876989393,
+              "category_coverage": 2.2881249640148984
+            },
+            "mean_predicted_loss": 0.0,
+            "max_predicted_loss": 0.0,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 0,
+            "harmed_requests": 0,
+            "helped_requests": 0
+          },
+          "novelty/native": {
+            "user_macro_delta": {
+              "category_gain": 0.012940964428668425,
+              "long_view_gain": -0.00030669338693570144,
+              "ndcg_gain": -0.00016564939615525587,
+              "changed": 0.05619775128870084,
+              "prediction_loss": 0.0004151274915217705,
+              "violation": 0.0,
+              "long_view_harm": 0.01035960892030395,
+              "long_view_help": 0.01005291553336825,
+              "hard_ild_gain": 0.008604840644836888,
+              "category_coverage_gain": 0.05619775128870084,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0004902085443340978
+            },
+            "request_mean_delta": {
+              "category_gain": 0.011841708391144356,
+              "long_view_gain": -0.001201966580201484,
+              "ndcg_gain": -0.0005742372035596842,
+              "changed": 0.06246003498823671,
+              "prediction_loss": 0.0004645649285004908,
+              "violation": 0.0,
+              "long_view_harm": 0.010749834107498342,
+              "long_view_help": 0.009547867527296857,
+              "hard_ild_gain": 0.009644638153265024,
+              "category_coverage_gain": 0.06246003498823671,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0007208783253906014
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.7506874738274288,
+              "long_views": 0.9646677724922638,
+              "ndcg3": 0.623081938302784,
+              "category_coverage": 2.344322715303599
+            },
+            "mean_predicted_loss": 0.0004645649285004908,
+            "max_predicted_loss": 0.014999218251882843,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 41416,
+            "harmed_requests": 7128,
+            "helped_requests": 6331
+          },
+          "mmr/native": {
+            "user_macro_delta": {
+              "category_gain": 0.008781253337352864,
+              "long_view_gain": -0.0005363270183097202,
+              "ndcg_gain": -0.00021823327362363479,
+              "changed": 0.04738299780631505,
+              "prediction_loss": 0.0003520666068079422,
+              "violation": 0.0,
+              "long_view_harm": 0.00887026064454468,
+              "long_view_help": 0.00833393362623496,
+              "hard_ild_gain": 0.007856471486374302,
+              "category_coverage_gain": 0.04447042664872416,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0009026877907750303
+            },
+            "request_mean_delta": {
+              "category_gain": 0.007913072329130723,
+              "long_view_gain": -0.000975749532484768,
+              "ndcg_gain": -0.000447281608423162,
+              "changed": 0.052981540688906315,
+              "prediction_loss": 0.00039221303982444933,
+              "violation": 0.0,
+              "long_view_harm": 0.009035108885805634,
+              "long_view_help": 0.008059359353320866,
+              "hard_ild_gain": 0.008831764895136492,
+              "category_coverage_gain": 0.04965011763286481,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0011039391928575738
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.7465277627361133,
+              "long_views": 0.9644381388608897,
+              "ndcg3": 0.6230293544253157,
+              "category_coverage": 2.3325953906636228
+            },
+            "mean_predicted_loss": 0.00039221303982444933,
+            "max_predicted_loss": 0.014999218251882843,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 35131,
+            "harmed_requests": 5991,
+            "helped_requests": 5344
+          },
+          "fixed_budget/native": {
+            "user_macro_delta": {
+              "category_gain": 0.012400694940660126,
+              "long_view_gain": -0.0003909112944789125,
+              "ndcg_gain": -0.00017325901761734895,
+              "changed": 0.05581916223417436,
+              "prediction_loss": 0.0004122334006496585,
+              "violation": 0.0,
+              "long_view_harm": 0.010310926169158885,
+              "long_view_help": 0.009920014874679967,
+              "hard_ild_gain": 0.008723707461063171,
+              "category_coverage_gain": 0.05476440615770899,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0009688765287102774
+            },
+            "request_mean_delta": {
+              "category_gain": 0.011310852385835797,
+              "long_view_gain": -0.0011582312843095857,
+              "ndcg_gain": -0.0005477818696905841,
+              "changed": 0.061980454847077274,
+              "prediction_loss": 0.000460956078285138,
+              "violation": 0.0,
+              "long_view_harm": 0.010650298606502986,
+              "long_view_help": 0.0094920673221934,
+              "hard_ild_gain": 0.00977546701252785,
+              "category_coverage_gain": 0.06081015865355613,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0011793448754298123
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.7501472043394205,
+              "long_views": 0.9645835545847206,
+              "ndcg3": 0.623074328681322,
+              "category_coverage": 2.3428893701726072
+            },
+            "mean_predicted_loss": 0.000460956078285138,
+            "max_predicted_loss": 0.014999218251882843,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 41098,
+            "harmed_requests": 7062,
+            "helped_requests": 6294
+          },
+          "personal_budget/native": {
+            "user_macro_delta": {
+              "category_gain": 0.010718608196520913,
+              "long_view_gain": -3.200768714723468e-05,
+              "ndcg_gain": 2.7910147792070112e-05,
+              "changed": 0.0448493070335607,
+              "prediction_loss": 0.0002741622886937978,
+              "violation": 0.0,
+              "long_view_harm": 0.008303120985000054,
+              "long_view_help": 0.008271113297852824,
+              "hard_ild_gain": 0.00701856960896744,
+              "category_coverage_gain": 0.04401730141723648,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0007866569797187438
+            },
+            "request_mean_delta": {
+              "category_gain": 0.009611208300657538,
+              "long_view_gain": -0.0007796947577969475,
+              "ndcg_gain": -0.00035495119111791213,
+              "changed": 0.048389334620256984,
+              "prediction_loss": 0.00028942793053322516,
+              "violation": 0.0,
+              "long_view_harm": 0.008546480062737527,
+              "long_view_help": 0.007766785304940581,
+              "hard_ild_gain": 0.0076467645935134314,
+              "category_coverage_gain": 0.04742866622428666,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0009169331000784219
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.7484651175952813,
+              "long_views": 0.9649424581920522,
+              "ndcg3": 0.6232754978467313,
+              "category_coverage": 2.332142265432135
+            },
+            "mean_predicted_loss": 0.00028942793053322516,
+            "max_predicted_loss": 0.014998659072861811,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 32086,
+            "harmed_requests": 5667,
+            "helped_requests": 5150
+          },
+          "continued_bce/native": {
+            "user_macro_delta": {
+              "category_gain": 0.004633326071696064,
+              "long_view_gain": 0.0007418255120664988,
+              "ndcg_gain": 0.0003198527642797894,
+              "changed": 0.2283034980240245,
+              "prediction_loss": 0.0011631000732966854,
+              "violation": 0.015987045466917545,
+              "long_view_harm": 0.014256091072086089,
+              "long_view_help": 0.014997639926109406,
+              "hard_ild_gain": 0.0019783669173333487,
+              "category_coverage_gain": 0.014316647189134184,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00022042104868559423
+            },
+            "request_mean_delta": {
+              "category_gain": 0.0036270133317246787,
+              "long_view_gain": -0.00044036918622187367,
+              "ndcg_gain": -0.0006051043295374313,
+              "changed": 0.24859142184955058,
+              "prediction_loss": 0.0013486916742248547,
+              "violation": 0.01963111540085661,
+              "long_view_harm": 0.015577305905773059,
+              "long_view_help": 0.015136936719551186,
+              "hard_ild_gain": 0.002332297761959383,
+              "category_coverage_gain": 0.016626953007178622,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0003498823671351873
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.7423798354704565,
+              "long_views": 0.9657162913912659,
+              "ndcg3": 0.6235674404632191,
+              "category_coverage": 2.3024416112040327
+            },
+            "mean_predicted_loss": 0.0013486916742248547,
+            "max_predicted_loss": 0.0917788294571028,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 13017,
+            "changed_requests": 164836,
+            "harmed_requests": 10329,
+            "helped_requests": 10037
+          },
+          "ddt/native": {
+            "user_macro_delta": {
+              "category_gain": 0.0062947472868867815,
+              "long_view_gain": 0.0003392318143529329,
+              "ndcg_gain": 6.15496923895516e-05,
+              "changed": 0.25017556156926374,
+              "prediction_loss": 0.001435699589269369,
+              "violation": 0.022575547157854457,
+              "long_view_harm": 0.0162643494225251,
+              "long_view_help": 0.01660433241075227,
+              "hard_ild_gain": 0.002842185135816426,
+              "category_coverage_gain": 0.020779347275006427,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00031300460143737226
+            },
+            "request_mean_delta": {
+              "category_gain": 0.005239186825119141,
+              "long_view_gain": -0.0009651927369246547,
+              "ndcg_gain": -0.0010006209502776478,
+              "changed": 0.27244525547445253,
+              "prediction_loss": 0.0016677658102196421,
+              "violation": 0.0276678530494058,
+              "long_view_harm": 0.017608734994269168,
+              "long_view_help": 0.016645050370995958,
+              "hard_ild_gain": 0.0033148338058755977,
+              "category_coverage_gain": 0.02408306689992158,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0005127586414912228
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.7440412566856471,
+              "long_views": 0.9653136976935524,
+              "ndcg3": 0.6233091373913289,
+              "category_coverage": 2.308904311289905
+            },
+            "mean_predicted_loss": 0.0016677658102196421,
+            "max_predicted_loss": 0.10470565602106058,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 18346,
+            "changed_requests": 180653,
+            "harmed_requests": 11676,
+            "helped_requests": 11037
+          },
+          "learned_fixed/native": {
+            "user_macro_delta": {
+              "category_gain": 0.008732741794327592,
+              "long_view_gain": 0.0033665139896919046,
+              "ndcg_gain": 0.002027440469557044,
+              "changed": 0.10821784180184085,
+              "prediction_loss": 0.0008065668416980078,
+              "violation": 0.0,
+              "long_view_harm": 0.01615279261083695,
+              "long_view_help": 0.019519306600528728,
+              "hard_ild_gain": 0.0032176057848825597,
+              "category_coverage_gain": 0.02184976880453317,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0004609022277880397
+            },
+            "request_mean_delta": {
+              "category_gain": 0.010114918260240092,
+              "long_view_gain": 0.004765639138565482,
+              "ndcg_gain": 0.0026109336454021017,
+              "changed": 0.11809283947638294,
+              "prediction_loss": 0.000887375205538783,
+              "violation": 0.0,
+              "long_view_harm": 0.01533751583519334,
+              "long_view_help": 0.02010315497375882,
+              "hard_ild_gain": 0.0035469576320604343,
+              "category_coverage_gain": 0.023734692646437835,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0006756349158472582
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.746479251193088,
+              "long_views": 0.9683409798688913,
+              "ndcg3": 0.6252750281684963,
+              "category_coverage": 2.3099747328194318
+            },
+            "mean_predicted_loss": 0.000887375205538783,
+            "max_predicted_loss": 0.014999218251882843,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 78305,
+            "harmed_requests": 10170,
+            "helped_requests": 13330
+          },
+          "learned_dynamic/native": {
+            "user_macro_delta": {
+              "category_gain": 0.007386133795637573,
+              "long_view_gain": 0.002946507489318583,
+              "ndcg_gain": 0.00165798886177353,
+              "changed": 0.08617802612677385,
+              "prediction_loss": 0.0005159843551435624,
+              "violation": 0.0,
+              "long_view_harm": 0.01306880078545075,
+              "long_view_help": 0.016015308274769297,
+              "hard_ild_gain": 0.0026195006515009117,
+              "category_coverage_gain": 0.017678518450808638,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0003988741412862353
+            },
+            "request_mean_delta": {
+              "category_gain": 0.008551004403691862,
+              "long_view_gain": 0.004077939313506666,
+              "ndcg_gain": 0.002198561841526918,
+              "changed": 0.09264945406285818,
+              "prediction_loss": 0.0005488799930463591,
+              "violation": 0.0,
+              "long_view_harm": 0.012467575556493938,
+              "long_view_help": 0.016545514870000604,
+              "hard_ild_gain": 0.00280961573264169,
+              "category_coverage_gain": 0.018711166073475297,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0005218073233998914
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.745132643194398,
+              "long_views": 0.967920973368518,
+              "ndcg3": 0.6249055765607128,
+              "category_coverage": 2.305803482465707
+            },
+            "mean_predicted_loss": 0.0005488799930463591,
+            "max_predicted_loss": 0.014998593100123166,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 61434,
+            "harmed_requests": 8267,
+            "helped_requests": 10971
+          },
+          "novelty/matched": {
+            "user_macro_delta": {
+              "category_gain": 0.008309687787373654,
+              "long_view_gain": 0.000328665641266145,
+              "ndcg_gain": 0.00016183295904614672,
+              "changed": 0.03461909879718021,
+              "prediction_loss": 0.00019489134241970396,
+              "violation": 0.0,
+              "long_view_harm": 0.00599594490541904,
+              "long_view_help": 0.006324610546685182,
+              "hard_ild_gain": 0.005294395769465763,
+              "category_coverage_gain": 0.03461909879718021,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0003191438934803971
+            },
+            "request_mean_delta": {
+              "category_gain": 0.007264583459009471,
+              "long_view_gain": -0.0005700669602461242,
+              "ndcg_gain": -0.00025165263210223974,
+              "changed": 0.03766815467213609,
+              "prediction_loss": 0.00020986391976773826,
+              "violation": 0.0,
+              "long_view_harm": 0.006367255836399831,
+              "long_view_help": 0.005797188876153707,
+              "hard_ild_gain": 0.005832252518549532,
+              "category_coverage_gain": 0.03766815467213609,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00044036918622187367
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.746056197186134,
+              "long_views": 0.9653031315204655,
+              "ndcg3": 0.6234094206579854,
+              "category_coverage": 2.322744062812079
+            },
+            "mean_predicted_loss": 0.00020986391976773826,
+            "max_predicted_loss": 0.011249823234777214,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 24977,
+            "harmed_requests": 4222,
+            "helped_requests": 3844
+          },
+          "mmr/matched": {
+            "user_macro_delta": {
+              "category_gain": 0.006922664374825002,
+              "long_view_gain": -2.6459194275473552e-05,
+              "ndcg_gain": 1.479219556274436e-05,
+              "changed": 0.03600403847520427,
+              "prediction_loss": 0.000202619923655469,
+              "violation": 0.0,
+              "long_view_harm": 0.006513581323962686,
+              "long_view_help": 0.006487122129687213,
+              "hard_ild_gain": 0.005974321955840612,
+              "category_coverage_gain": 0.03378465059902643,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0007157032395852754
+            },
+            "request_mean_delta": {
+              "category_gain": 0.006077698015322435,
+              "long_view_gain": -0.0005489533691258973,
+              "ndcg_gain": -0.00023698526360859843,
+              "changed": 0.040234964106895095,
+              "prediction_loss": 0.0002240916531792181,
+              "violation": 0.0,
+              "long_view_harm": 0.006715630089883574,
+              "long_view_help": 0.006166676720757676,
+              "hard_ild_gain": 0.006692631356699192,
+              "category_coverage_gain": 0.037552029920974846,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0008626410086264101
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.7446691737735854,
+              "long_views": 0.964948006684924,
+              "ndcg3": 0.6232623798945021,
+              "category_coverage": 2.321909614613925
+            },
+            "mean_predicted_loss": 0.0002240916531792181,
+            "max_predicted_loss": 0.011249999666554177,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 26679,
+            "harmed_requests": 4453,
+            "helped_requests": 4089
+          },
+          "personal_budget/matched": {
+            "user_macro_delta": {
+              "category_gain": 0.008756199080214714,
+              "long_view_gain": 0.00017832407554529872,
+              "ndcg_gain": 0.0001245802170404505,
+              "changed": 0.03620791541924581,
+              "prediction_loss": 0.0002221136193746688,
+              "violation": 0.0,
+              "long_view_harm": 0.006523706634483987,
+              "long_view_help": 0.006702030710029284,
+              "hard_ild_gain": 0.005669569114666273,
+              "category_coverage_gain": 0.035620264532713296,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.000576417511875948
+            },
+            "request_mean_delta": {
+              "category_gain": 0.007698920190625565,
+              "long_view_gain": -0.0005715750738975689,
+              "ndcg_gain": -0.0002506056177427164,
+              "changed": 0.0387464559329191,
+              "prediction_loss": 0.00023172228600595778,
+              "violation": 0.0,
+              "long_view_harm": 0.0068257223864390424,
+              "long_view_help": 0.0062541473125414734,
+              "hard_ild_gain": 0.006129476584021791,
+              "category_coverage_gain": 0.03797731797068227,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0007329432346021596
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.7465027084789752,
+              "long_views": 0.9651527899547447,
+              "ndcg3": 0.6233721679159797,
+              "category_coverage": 2.3237452285476117
+            },
+            "mean_predicted_loss": 0.00023172228600595778,
+            "max_predicted_loss": 0.014998659072861811,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 25692,
+            "harmed_requests": 4526,
+            "helped_requests": 4147
+          },
+          "learned_fixed/matched": {
+            "user_macro_delta": {
+              "category_gain": 0.005688790932064213,
+              "long_view_gain": 0.0018398860600366761,
+              "ndcg_gain": 0.0009439379125683775,
+              "changed": 0.03142996019691117,
+              "prediction_loss": 0.0001708771033147652,
+              "violation": 0.0,
+              "long_view_harm": 0.0045398680928112655,
+              "long_view_help": 0.006379754152847936,
+              "hard_ild_gain": 0.0021124505307805706,
+              "category_coverage_gain": 0.014603522483367642,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00035739043265996327
+            },
+            "request_mean_delta": {
+              "category_gain": 0.005970621946069856,
+              "long_view_gain": 0.0020827049526452313,
+              "ndcg_gain": 0.0011330021668892285,
+              "changed": 0.0346232732098691,
+              "prediction_loss": 0.00019033990022318724,
+              "violation": 0.0,
+              "long_view_harm": 0.00465102250105568,
+              "long_view_help": 0.006733727453700911,
+              "hard_ild_gain": 0.002311561199252026,
+              "category_coverage_gain": 0.015788441816975328,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.000491645050370996
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.7434353003308246,
+              "long_views": 0.9668143519392361,
+              "ndcg3": 0.6241915256115077,
+              "category_coverage": 2.3027284864982662
+            },
+            "mean_predicted_loss": 0.00019033990022318724,
+            "max_predicted_loss": 0.011249823234777214,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 22958,
+            "harmed_requests": 3084,
+            "helped_requests": 4465
+          }
+        }
+      },
+      "all_requests": {
+        "users": 26579,
+        "ndcg_users": 21016,
+        "requests": 1347177,
+        "ndcg_requests": 797383,
+        "original_user_macro": {
+          "long_view_categories": 0.46187736051686795,
+          "long_views": 0.6081420408170052,
+          "ndcg3": 0.6475444043532134,
+          "category_coverage": 1.7332830970735822,
+          "same_author_pairs": 0.0,
+          "known_author_pairs": 1.814565302161382
+        },
+        "arms": {
+          "original/native": {
+            "user_macro_delta": {
+              "category_gain": 0.0,
+              "long_view_gain": 0.0,
+              "ndcg_gain": 0.0,
+              "changed": 0.0,
+              "prediction_loss": 0.0,
+              "violation": 0.0,
+              "long_view_harm": 0.0,
+              "long_view_help": 0.0,
+              "hard_ild_gain": 0.0,
+              "category_coverage_gain": 0.0,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0
+            },
+            "request_mean_delta": {
+              "category_gain": 0.0,
+              "long_view_gain": 0.0,
+              "ndcg_gain": 0.0,
+              "changed": 0.0,
+              "prediction_loss": 0.0,
+              "violation": 0.0,
+              "long_view_harm": 0.0,
+              "long_view_help": 0.0,
+              "hard_ild_gain": 0.0,
+              "category_coverage_gain": 0.0,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.46187736051686795,
+              "long_views": 0.6081420408170052,
+              "ndcg3": 0.6475444043532134,
+              "category_coverage": 1.7332830970735822
+            },
+            "mean_predicted_loss": 0.0,
+            "max_predicted_loss": 0.0,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 0,
+            "harmed_requests": 0,
+            "helped_requests": 0
+          },
+          "novelty/native": {
+            "user_macro_delta": {
+              "category_gain": 0.004245258018766817,
+              "long_view_gain": -0.00015956915566148723,
+              "ndcg_gain": -4.557047382049949e-05,
+              "changed": 0.018674888609998205,
+              "prediction_loss": 0.00013779004166912702,
+              "violation": 0.0,
+              "long_view_harm": 0.0034166098298075392,
+              "long_view_help": 0.0032570406741460538,
+              "hard_ild_gain": 0.0028615436862083816,
+              "category_coverage_gain": 0.018674888609998205,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00018158683385814997
+            },
+            "request_mean_delta": {
+              "category_gain": 0.005828484304586554,
+              "long_view_gain": -0.0005916074873606067,
+              "ndcg_gain": -0.0003165854336243301,
+              "changed": 0.030742805139933358,
+              "prediction_loss": 0.00022865867869634459,
+              "violation": 0.0,
+              "long_view_harm": 0.0052910642031447986,
+              "long_view_help": 0.004699456715784192,
+              "hard_ild_gain": 0.004747087180576103,
+              "category_coverage_gain": 0.030742805139933358,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0003548160338248055
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.46612261853563475,
+              "long_views": 0.6079824716613437,
+              "ndcg3": 0.6474988338793929,
+              "category_coverage": 1.7519579856835803
+            },
+            "mean_predicted_loss": 0.00022865867869634459,
+            "max_predicted_loss": 0.014999218251882843,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 41416,
+            "harmed_requests": 7128,
+            "helped_requests": 6331
+          },
+          "mmr/native": {
+            "user_macro_delta": {
+              "category_gain": 0.002869802484880634,
+              "long_view_gain": -0.00017357611991819855,
+              "ndcg_gain": -9.210541757857653e-05,
+              "changed": 0.015770475340131266,
+              "prediction_loss": 0.00011623726946025197,
+              "violation": 0.0,
+              "long_view_harm": 0.002928254351973244,
+              "long_view_help": 0.002754678232055039,
+              "hard_ild_gain": 0.0026105215525146293,
+              "category_coverage_gain": 0.014766589657005969,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00032089863529441843
+            },
+            "request_mean_delta": {
+              "category_gain": 0.0038948111495371433,
+              "long_view_gain": -0.0004802635436917346,
+              "ndcg_gain": -0.0002465929429111203,
+              "changed": 0.02607749390020762,
+              "prediction_loss": 0.0001930471069850479,
+              "violation": 0.0,
+              "long_view_harm": 0.004447077110134748,
+              "long_view_help": 0.003966813566443014,
+              "hard_ild_gain": 0.004346991276326054,
+              "category_coverage_gain": 0.02443776875644403,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0005433584451040955
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.46474716300174856,
+              "long_views": 0.607968464697087,
+              "ndcg3": 0.6474522989356348,
+              "category_coverage": 1.7480496867305881
+            },
+            "mean_predicted_loss": 0.0001930471069850479,
+            "max_predicted_loss": 0.014999218251882843,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 35131,
+            "harmed_requests": 5991,
+            "helped_requests": 5344
+          },
+          "fixed_budget/native": {
+            "user_macro_delta": {
+              "category_gain": 0.004063026279702406,
+              "long_view_gain": -0.00016614290572685824,
+              "ndcg_gain": -4.820154563749645e-05,
+              "changed": 0.018577652937766653,
+              "prediction_loss": 0.00013697451836712878,
+              "violation": 0.0,
+              "long_view_harm": 0.003400248801915653,
+              "long_view_help": 0.003234105896188799,
+              "hard_ild_gain": 0.0029010366910375987,
+              "category_coverage_gain": 0.018213540906154378,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00034159839654417605
+            },
+            "request_mean_delta": {
+              "category_gain": 0.005567197183443601,
+              "long_view_gain": -0.0005700809915846248,
+              "ndcg_gain": -0.0003020002181546484,
+              "changed": 0.030506755979355347,
+              "prediction_loss": 0.0002268824040117292,
+              "violation": 0.0,
+              "long_view_harm": 0.005242072867930494,
+              "long_view_help": 0.00467199187634587,
+              "hard_ild_gain": 0.004811481094664596,
+              "category_coverage_gain": 0.029930736644108384,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0005804730929937195
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.46594038679657035,
+              "long_views": 0.6079758979112784,
+              "ndcg3": 0.6474962028075759,
+              "category_coverage": 1.7514966379797365
+            },
+            "mean_predicted_loss": 0.0002268824040117292,
+            "max_predicted_loss": 0.014999218251882843,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 41098,
+            "harmed_requests": 7062,
+            "helped_requests": 6294
+          },
+          "personal_budget/native": {
+            "user_macro_delta": {
+              "category_gain": 0.0035393580815723347,
+              "long_view_gain": -9.685753808769941e-06,
+              "ndcg_gain": 5.0163952982963444e-05,
+              "changed": 0.015069988140046895,
+              "prediction_loss": 9.255475377357785e-05,
+              "violation": 0.0,
+              "long_view_harm": 0.0027536223100424447,
+              "long_view_help": 0.0027439365562336735,
+              "hard_ild_gain": 0.002357349150267792,
+              "category_coverage_gain": 0.014771738275295777,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00027231286349767867
+            },
+            "request_mean_delta": {
+              "category_gain": 0.004730633020011476,
+              "long_view_gain": -0.00038376545917871225,
+              "ndcg_gain": -0.0001956898230538577,
+              "changed": 0.023817211843729518,
+              "prediction_loss": 0.000142456315820394,
+              "violation": 0.0,
+              "long_view_harm": 0.004206574191809985,
+              "long_view_help": 0.0038228087326312725,
+              "hard_ild_gain": 0.003763734584740451,
+              "category_coverage_gain": 0.023344371229615708,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0004513141183378279
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.4654167185984403,
+              "long_views": 0.6081323550631964,
+              "ndcg3": 0.6475945683061963,
+              "category_coverage": 1.748054835348878
+            },
+            "mean_predicted_loss": 0.000142456315820394,
+            "max_predicted_loss": 0.014998659072861811,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 32086,
+            "harmed_requests": 5667,
+            "helped_requests": 5150
+          },
+          "continued_bce/native": {
+            "user_macro_delta": {
+              "category_gain": 0.0015702392792454295,
+              "long_view_gain": 0.0002655895118983903,
+              "ndcg_gain": 0.0002790440896859451,
+              "changed": 0.07354924045398804,
+              "prediction_loss": 0.0003701140943715283,
+              "violation": 0.005021019175871728,
+              "long_view_harm": 0.004599863668183686,
+              "long_view_help": 0.004865228326412031,
+              "hard_ild_gain": 0.0006337700946105544,
+              "category_coverage_gain": 0.0046393022291593145,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 7.796370753036654e-05
+            },
+            "request_mean_delta": {
+              "category_gain": 0.0017852145634909148,
+              "long_view_gain": -0.0002167495436754042,
+              "ndcg_gain": -0.00033360293510599124,
+              "changed": 0.12235660199068125,
+              "prediction_loss": 0.0006638255220694954,
+              "violation": 0.009662427431584714,
+              "long_view_harm": 0.007667143961038527,
+              "long_view_help": 0.007450394417363123,
+              "hard_ild_gain": 0.001147956059226091,
+              "category_coverage_gain": 0.008183779859662094,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0001722119662078554
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.4634475997961134,
+              "long_views": 0.6084076303289035,
+              "ndcg3": 0.6478234484428993,
+              "category_coverage": 1.7379223993027415
+            },
+            "mean_predicted_loss": 0.0006638255220694954,
+            "max_predicted_loss": 0.0917788294571028,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 13017,
+            "changed_requests": 164836,
+            "harmed_requests": 10329,
+            "helped_requests": 10037
+          },
+          "ddt/native": {
+            "user_macro_delta": {
+              "category_gain": 0.0020564309244450905,
+              "long_view_gain": 9.443424783274269e-05,
+              "ndcg_gain": 0.00015262783307199094,
+              "changed": 0.08049328243830976,
+              "prediction_loss": 0.00045952067123363626,
+              "violation": 0.007185334545497761,
+              "long_view_harm": 0.005243867095858917,
+              "long_view_help": 0.005338501935603946,
+              "hard_ild_gain": 0.0009225966939906443,
+              "category_coverage_gain": 0.006780108520764933,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00011169915554850594
+            },
+            "request_mean_delta": {
+              "category_gain": 0.002578725735371076,
+              "long_view_gain": -0.0004750674929871873,
+              "ndcg_gain": -0.0005516570773776297,
+              "changed": 0.1340974497040849,
+              "prediction_loss": 0.0008208736887880659,
+              "violation": 0.01361810660366084,
+              "long_view_harm": 0.008667012575184999,
+              "long_view_help": 0.008192687375155603,
+              "hard_ild_gain": 0.001631559921227865,
+              "category_coverage_gain": 0.011853676242988114,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00025237960564944325
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.463933791441313,
+              "long_views": 0.6082364750648379,
+              "ndcg3": 0.6476970321862854,
+              "category_coverage": 1.740063205594347
+            },
+            "mean_predicted_loss": 0.0008208736887880659,
+            "max_predicted_loss": 0.10470565602106058,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 18346,
+            "changed_requests": 180653,
+            "harmed_requests": 11676,
+            "helped_requests": 11037
+          },
+          "learned_fixed/native": {
+            "user_macro_delta": {
+              "category_gain": 0.0029256287446085593,
+              "long_view_gain": 0.0011821620219251037,
+              "ndcg_gain": 0.0010613175003376311,
+              "changed": 0.03515584804502062,
+              "prediction_loss": 0.0002612326864075284,
+              "violation": 0.0,
+              "long_view_harm": 0.005143443382280469,
+              "long_view_help": 0.006325605404205554,
+              "hard_ild_gain": 0.001053692507813407,
+              "category_coverage_gain": 0.0071536637846006685,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00016917253515095476
+            },
+            "request_mean_delta": {
+              "category_gain": 0.004978558867914164,
+              "long_view_gain": 0.002345645746624237,
+              "ndcg_gain": 0.0014394461995321853,
+              "changed": 0.05812525005994015,
+              "prediction_loss": 0.0004367657340413741,
+              "violation": 0.0,
+              "long_view_harm": 0.007549119380749523,
+              "long_view_help": 0.00989476512737376,
+              "hard_ild_gain": 0.0017458111789814055,
+              "category_coverage_gain": 0.011682206569738052,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0003325472450910311
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.4648029892614765,
+              "long_views": 0.6093242028389303,
+              "ndcg3": 0.648605721853551,
+              "category_coverage": 1.7404367608581828
+            },
+            "mean_predicted_loss": 0.0004367657340413741,
+            "max_predicted_loss": 0.014999218251882843,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 78305,
+            "harmed_requests": 10170,
+            "helped_requests": 13330
+          },
+          "learned_dynamic/native": {
+            "user_macro_delta": {
+              "category_gain": 0.0025458544744881044,
+              "long_view_gain": 0.001100368982242205,
+              "ndcg_gain": 0.000863765221656057,
+              "changed": 0.02834956553574037,
+              "prediction_loss": 0.00017082709016723395,
+              "violation": 0.0,
+              "long_view_harm": 0.004198958303054952,
+              "long_view_help": 0.00529932728529715,
+              "hard_ild_gain": 0.0008733734934990388,
+              "category_coverage_gain": 0.005913696773327714,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00014287460691239756
+            },
+            "request_mean_delta": {
+              "category_gain": 0.004208801070683363,
+              "long_view_gain": 0.002007160157870866,
+              "ndcg_gain": 0.001212099546380857,
+              "changed": 0.04560202556902322,
+              "prediction_loss": 0.00027015852095840396,
+              "violation": 0.0,
+              "long_view_harm": 0.0061365358820704334,
+              "long_view_help": 0.0081436960399413,
+              "hard_ild_gain": 0.001382891780367429,
+              "category_coverage_gain": 0.0092096287273313,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0002568333633961981
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.4644232149913561,
+              "long_views": 0.6092424097992474,
+              "ndcg3": 0.6484081695748695,
+              "category_coverage": 1.73919679384691
+            },
+            "mean_predicted_loss": 0.00027015852095840396,
+            "max_predicted_loss": 0.014998593100123166,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 61434,
+            "harmed_requests": 8267,
+            "helped_requests": 10971
+          },
+          "novelty/matched": {
+            "user_macro_delta": {
+              "category_gain": 0.0027390483964372103,
+              "long_view_gain": 9.26676593610217e-05,
+              "ndcg_gain": 8.605031219146249e-05,
+              "changed": 0.011437146180357117,
+              "prediction_loss": 6.433127094976732e-05,
+              "violation": 0.0,
+              "long_view_harm": 0.0019535532550438283,
+              "long_view_help": 0.0020462209144048484,
+              "hard_ild_gain": 0.001753699670951129,
+              "category_coverage_gain": 0.011437146180357117,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0001105193094583651
+            },
+            "request_mean_delta": {
+              "category_gain": 0.0035756251776863767,
+              "long_view_gain": -0.0002805867380455575,
+              "ndcg_gain": -0.00013873980501946182,
+              "changed": 0.018540251206782776,
+              "prediction_loss": 0.00010329494039728401,
+              "violation": 0.0,
+              "long_view_harm": 0.003133960867799851,
+              "long_view_help": 0.0028533741297542938,
+              "hard_ild_gain": 0.0028706324410228377,
+              "category_coverage_gain": 0.018540251206782776,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0002167495436754042
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.46461640891330513,
+              "long_views": 0.6082347084763662,
+              "ndcg3": 0.6476304546654048,
+              "category_coverage": 1.7447202432539393
+            },
+            "mean_predicted_loss": 0.00010329494039728401,
+            "max_predicted_loss": 0.011249823234777214,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 24977,
+            "harmed_requests": 4222,
+            "helped_requests": 3844
+          },
+          "mmr/matched": {
+            "user_macro_delta": {
+              "category_gain": 0.002286569691566864,
+              "long_view_gain": 2.6181677526070612e-05,
+              "ndcg_gain": 3.790602445360492e-05,
+              "changed": 0.012073410843430247,
+              "prediction_loss": 6.76104387295108e-05,
+              "violation": 0.0,
+              "long_view_harm": 0.002147661198470714,
+              "long_view_help": 0.002173842875996781,
+              "hard_ild_gain": 0.0019983905096999034,
+              "category_coverage_gain": 0.01128387198269088,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00024772736452172633
+            },
+            "request_mean_delta": {
+              "category_gain": 0.002991440619903695,
+              "long_view_gain": -0.00027019463663646275,
+              "ndcg_gain": -0.00013065346859628604,
+              "changed": 0.019803633820945576,
+              "prediction_loss": 0.00011029782529695498,
+              "violation": 0.0,
+              "long_view_harm": 0.003305430541049914,
+              "long_view_help": 0.003035235904413451,
+              "hard_ild_gain": 0.003294110573443653,
+              "category_coverage_gain": 0.018483094649032757,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00042459157185729864
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.4641639302084348,
+              "long_views": 0.6081682224945313,
+              "ndcg3": 0.647582310377667,
+              "category_coverage": 1.744566969056273
+            },
+            "mean_predicted_loss": 0.00011029782529695498,
+            "max_predicted_loss": 0.011249999666554177,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 26679,
+            "harmed_requests": 4453,
+            "helped_requests": 4089
+          },
+          "personal_budget/matched": {
+            "user_macro_delta": {
+              "category_gain": 0.0029034938359524484,
+              "long_view_gain": 5.9043349539956445e-05,
+              "ndcg_gain": 6.403480373404917e-05,
+              "changed": 0.012088457016855588,
+              "prediction_loss": 7.45395661007049e-05,
+              "violation": 0.0,
+              "long_view_harm": 0.002144931160213185,
+              "long_view_help": 0.002203974509753139,
+              "hard_ild_gain": 0.0018920703589555433,
+              "category_coverage_gain": 0.011877262867192984,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.0002093837531011117
+            },
+            "request_mean_delta": {
+              "category_gain": 0.003789405549530611,
+              "long_view_gain": -0.00028132903100335,
+              "ndcg_gain": -0.0001381625705718053,
+              "changed": 0.0190709906716044,
+              "prediction_loss": 0.00011405361983230896,
+              "violation": 0.0,
+              "long_view_harm": 0.003359617926968765,
+              "long_view_help": 0.003078288895965415,
+              "hard_ild_gain": 0.003016926011454448,
+              "category_coverage_gain": 0.018692421263130234,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00036075437748714535
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.4647808543528204,
+              "long_views": 0.6082010841665452,
+              "ndcg3": 0.6476084391569474,
+              "category_coverage": 1.7451603599407752
+            },
+            "mean_predicted_loss": 0.00011405361983230896,
+            "max_predicted_loss": 0.014998659072861811,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 25692,
+            "harmed_requests": 4526,
+            "helped_requests": 4147
+          },
+          "learned_fixed/matched": {
+            "user_macro_delta": {
+              "category_gain": 0.001886070517659068,
+              "long_view_gain": 0.0006356514871243081,
+              "ndcg_gain": 0.0004614750391913852,
+              "changed": 0.01045691192967633,
+              "prediction_loss": 5.6774079430779834e-05,
+              "violation": 0.0,
+              "long_view_harm": 0.0014829385850063138,
+              "long_view_help": 0.002118590072130629,
+              "hard_ild_gain": 0.0007041826817254479,
+              "category_coverage_gain": 0.004860692509605756,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00013359505948466093
+            },
+            "request_mean_delta": {
+              "category_gain": 0.0029387378199004287,
+              "long_view_gain": 0.001025106574711415,
+              "ndcg_gain": 0.0006246407931746812,
+              "changed": 0.01704156172499976,
+              "prediction_loss": 9.368522550488244e-05,
+              "violation": 0.0,
+              "long_view_harm": 0.002289231481832009,
+              "long_view_help": 0.0033143380565434236,
+              "hard_ild_gain": 0.0011377495310564488,
+              "category_coverage_gain": 0.007771064975129475,
+              "same_author_pair_gain": 0.0,
+              "known_author_pair_gain": 0.00024198750424034852
+            },
+            "absolute_user_macro": {
+              "long_view_categories": 0.463763431034527,
+              "long_views": 0.6087776923041295,
+              "ndcg3": 0.6480058793924047,
+              "category_coverage": 1.738143789583188
+            },
+            "mean_predicted_loss": 9.368522550488244e-05,
+            "max_predicted_loss": 0.011249823234777214,
+            "same_author_repetition_rate": 0.0,
+            "budget_violations": 0,
+            "changed_requests": 22958,
+            "harmed_requests": 3084,
+            "helped_requests": 4465
+          }
+        }
+      }
+    }
+  },
+  "matched": {
+    "swap_rate_diff": 0.0026447286400836517,
+    "mean_prediction_loss_diff": 1.7988254687890926e-05,
+    "within_mutual_tolerance": true
+  },
+  "paired_contrasts": {
+    "learned_fixed/native vs novelty/native": {
+      "eligible": {
+        "mean": [
+          -0.0030321495624169273,
+          0.0049829154694363215,
+          0.0025664756977289097
+        ],
+        "lo": [
+          -0.003807361285092047,
+          0.004178751232385847,
+          0.0021826526753875226
+        ],
+        "hi": [
+          -0.0022378259324279796,
+          0.005806897751232554,
+          0.0029632525419642833
+        ]
+      },
+      "all_requests": {
+        "mean": [
+          -0.0010318162124734222,
+          0.0016630837728036337,
+          0.0012764451456183789
+        ],
+        "lo": [
+          -0.0012868842809556594,
+          0.001397725642615857,
+          0.0010725936542780453
+        ],
+        "hi": [
+          -0.0007837462290700522,
+          0.0019340415174446983,
+          0.0014825736714955723
+        ]
+      }
+    },
+    "learned_fixed/matched vs novelty/matched": {
+      "eligible": {
+        "mean": [
+          -0.0016982544789431247,
+          0.0023753211240309475,
+          0.0010903228305452733
+        ],
+        "lo": [
+          -0.0021810810277924286,
+          0.001865610366037716,
+          0.0008538949240727611
+        ],
+        "hi": [
+          -0.001194135483514826,
+          0.0029070437455745077,
+          0.0013366205051038962
+        ]
+      },
+      "all_requests": {
+        "mean": [
+          -0.0005631942089242736,
+          0.0007911587678700707,
+          0.0005375307730207745
+        ],
+        "lo": [
+          -0.0006967298839372584,
+          0.0006356549986055682,
+          0.00041410098843413455
+        ],
+        "hi": [
+          -0.00042153049123729713,
+          0.0009547353256142145,
+          0.0006627578976769852
+        ]
+      }
+    },
+    "learned_fixed/native vs original/native": {
+      "eligible": {
+        "mean": [
+          0.00932348014206357,
+          0.00429741263537656,
+          0.002222862650182722
+        ],
+        "lo": [
+          0.008533289765367911,
+          0.00348976023714067,
+          0.0018380153375559581
+        ],
+        "hi": [
+          0.010106014146259591,
+          0.005084187541203222,
+          0.002607146287758887
+        ]
+      },
+      "all_requests": {
+        "mean": [
+          0.0030577898745628115,
+          0.0013874066525001376,
+          0.001132434140288771
+        ],
+        "lo": [
+          0.002816017405763936,
+          0.0011394915184407878,
+          0.0009314186617876343
+        ],
+        "hi": [
+          0.0032994470193703287,
+          0.0016337187983095761,
+          0.0013236403490491263
+        ]
+      }
+    },
+    "ddt/native vs continued_bce/native": {
+      "eligible": {
+        "mean": [
+          0.001852213715873465,
+          -0.00023094997314336959,
+          -0.00017834491876324966
+        ],
+        "lo": [
+          0.0015715490127935477,
+          -0.0005365117436425544,
+          -0.00036522963830115624
+        ],
+        "hi": [
+          0.0021237752553518773,
+          6.586352453643561e-05,
+          5.706174400511586e-06
+        ]
+      },
+      "all_requests": {
+        "mean": [
+          0.0005789556183615642,
+          -9.777064484528007e-05,
+          -0.00010293482851807208
+        ],
+        "lo": [
+          0.0005042100644170418,
+          -0.00018517647139061643,
+          -0.00020207128511228132
+        ],
+        "hi": [
+          0.0006550091584480736,
+          -8.589503740708587e-06,
+          -4.011262155905811e-06
+        ]
+      }
+    }
+  },
+  "primary_gates": {
+    "diversity_superiority": false,
+    "noninferior_long_view": true,
+    "noninferior_ndcg": true,
+    "zero_budget_violations": true,
+    "practical_category_target": false
+  },
+  "primary_accepted": false,
+  "protocol": {
+    "test_days": [
+      "2024-02-12",
+      "2024-02-13",
+      "2024-02-14",
+      "2024-02-15",
+      "2024-02-16",
+      "2024-02-17",
+      "2024-02-18"
+    ],
+    "primary_comparison": [
+      "learned_fixed/native",
+      "novelty/native"
+    ],
+    "secondary_comparisons": [
+      [
+        "learned_fixed/matched",
+        "novelty/matched"
+      ],
+      [
+        "learned_fixed/native",
+        "original/native"
+      ],
+      [
+        "ddt/native",
+        "continued_bce/native"
+      ]
+    ],
+    "decision": {
+      "min_category_gain_ci": 0.0,
+      "category_practical_target": 0.01,
+      "long_view_margin": 0.005,
+      "ndcg_margin": 0.005,
+      "prediction_cap": 0.015,
+      "bootstrap_draws": 5000,
+      "bootstrap_seed": 20261210
+    },
+    "frozen_parameters": {
+      "original/native": {},
+      "novelty/native": {
+        "cap": 0.015,
+        "thin": 1.0,
+        "parameters": 0.15
+      },
+      "mmr/native": {
+        "cap": 0.015,
+        "thin": 1.0,
+        "parameters": 0.45
+      },
+      "fixed_budget/native": {
+        "cap": 0.015,
+        "thin": 1.0,
+        "parameters": 0.35
+      },
+      "personal_budget/native": {
+        "cap": 0.015,
+        "thin": 1.0,
+        "parameters": 0.35
+      },
+      "continued_bce/native": {},
+      "ddt/native": {},
+      "learned_fixed/native": {
+        "cap": 0.015,
+        "thin": 1.0,
+        "parameters": {
+          "minimum": 0.01,
+          "risk_penalty": 0.0,
+          "risk_cap": 0.3
+        }
+      },
+      "learned_dynamic/native": {
+        "cap": 0.015,
+        "thin": 1.0,
+        "parameters": {
+          "minimum": 0.01,
+          "risk_penalty": 0.0,
+          "risk_cap": 0.3
+        }
+      },
+      "novelty/matched": {
+        "cap": 0.01125,
+        "thin": 0.8,
+        "parameters": 0.15
+      },
+      "mmr/matched": {
+        "cap": 0.01125,
+        "thin": 1.0,
+        "parameters": 0.45
+      },
+      "personal_budget/matched": {
+        "cap": 0.015,
+        "thin": 0.8,
+        "parameters": 0.35
+      },
+      "learned_fixed/matched": {
+        "cap": 0.01125,
+        "thin": 1.0,
+        "parameters": {
+          "minimum": 0.03,
+          "risk_penalty": 0.5,
+          "risk_cap": 0.24
+        }
+      }
+    }
+  }
+}

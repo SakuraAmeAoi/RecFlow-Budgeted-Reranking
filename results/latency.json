@@ -1,0 +1,41 @@
+{
+  "scope": "JSON to JSON with in-memory lookup",
+  "concurrency": 1,
+  "cpu_logical_cores": 20,
+  "checkpoint_seed": 42,
+  "portable_parity": {
+    "requests": 512,
+    "max_logit_error_vs_development_gpu": 0.002265453338623047,
+    "identical_top3": 512
+  },
+  "cpu": {
+    "all_request_mix": {
+      "requests": 10000,
+      "warmup": 200,
+      "wall_seconds": 11.5144209,
+      "requests_per_second": 868.4761558438428,
+      "latency_ms": {
+        "p50": 0.41575,
+        "p95": 4.418249999999996,
+        "p99": 7.071121000000005
+      }
+    },
+    "eligible_only": {
+      "requests": 10000,
+      "warmup": 200,
+      "wall_seconds": 20.9298058,
+      "requests_per_second": 477.7875196529535,
+      "latency_ms": {
+        "p50": 0.96295,
+        "p95": 5.422325,
+        "p99": 8.17445
+      }
+    }
+  },
+  "gpu": {
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "torch": "2.5.1+cu121",
+    "peak_cuda_mib": 356.2294921875,
+    "seconds": 23.090037386
+  }
+}

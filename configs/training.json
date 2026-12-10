@@ -1,0 +1,21 @@
+{
+  "seeds": [42, 43, 44],
+  "cache": "runs/features",
+  "source": "runs/partitions",
+  "protocol": "configs/protocol.json",
+  "rankers": "runs/rankers",
+  "plan": "runs/ddt_batches.npz",
+  "oof_folds": [
+    ["2024-01-21", "2024-01-23", "2024-01-25", "2024-01-28"],
+    ["2024-01-25", "2024-01-27", "2024-01-29", "2024-02-01"],
+    ["2024-01-29", "2024-01-31", "2024-02-02", "2024-02-03"]
+  ],
+  "oof_batch_size": 4096,
+  "expected_ddt_steps": 120,
+  "expected_ddt_groups_per_step": 128,
+  "ddt_alpha": 0.25,
+  "ddt_learning_rate": 0.0001,
+  "soft_sort_strength": 0.05,
+  "heads": {"max_iter": 100, "max_leaf_nodes": 15, "min_samples_leaf": 100, "l2_regularization": 2},
+  "policy_grid": {"min_gain": [0.01, 0.03, 0.06, 0.1, 0.15], "risk_penalty": [0, 0.5, 1], "risk_cap": [0.12, 0.2, 0.3]}
+}

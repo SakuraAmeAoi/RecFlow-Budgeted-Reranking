@@ -1,0 +1,17 @@
+/data/
+/runs/
+/.venv/
+__pycache__/
+*.py[cod]
+/.pytest_cache/
+/.vscode/
+.env
+.env.*
+*.npz
+*.npy
+*.parquet
+*.feather
+*.tar.gz
+*.pth
+*.pt
+*.joblib

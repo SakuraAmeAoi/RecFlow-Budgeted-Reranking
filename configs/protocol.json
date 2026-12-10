@@ -1,0 +1,28 @@
+{
+  "k": 3,
+  "primary_scope": "4-6 distinct realshow videos per request",
+  "label": "released long_view",
+  "unknown_category": "nonpositive",
+  "score_tie_break": "video_id ascending",
+  "position_weights": "1/log2(rank+1), rank starts at 1",
+  "prediction_budget_per_request": 0.015,
+  "budget_tolerance": 1e-12,
+  "minimum_worthwhile_long_view_category_gain": 0.01,
+  "noninferiority_margin_long_views": 0.005,
+  "noninferiority_margin_ndcg": 0.005,
+  "alpha_one_sided": 0.025,
+  "target_power_per_outcome": 0.95,
+  "variance_stress_sd_multiplier": 1.5,
+  "planned_user_bootstrap_draws": 5000,
+  "bootstrap_seed": 20261209,
+  "selection_label_cutoffs_inclusive": {
+    "fit_parameters": "2024-02-03",
+    "fit_calibrator": "2024-02-06",
+    "select_policy": "2024-02-10"
+  },
+  "reporting_unit": "equal-user mean of within-user request means",
+  "primary_metric": "number of distinct known categories with observed long_view among selected Top-3",
+  "comparison": "paired against strongest eligible baseline locked using validation",
+  "score_fit_period_for_power": ["2024-01-13", "2024-01-27"],
+  "power_days": ["2024-01-29", "2024-02-04"]
+}

@@ -1,0 +1,23 @@
+{
+  "seeds": [42, 43, 44],
+  "tune_days": ["2024-02-08", "2024-02-09"],
+  "diagnostic_day": "2024-02-10",
+  "caps": [0.0075, 0.01125, 0.015],
+  "thinning": [0.2, 0.4, 0.6, 0.8, 1.0],
+  "rule_author_weights": [0.15, 0.35, 0.5],
+  "mmr_relevance_weights": [0.45, 0.7, 0.9],
+  "learned_settings": [
+    {"minimum": 0.01, "risk_penalty": 0.0, "risk_cap": 0.3},
+    {"minimum": 0.03, "risk_penalty": 0.5, "risk_cap": 0.24},
+    {"minimum": 0.06, "risk_penalty": 1.0, "risk_cap": 0.18}
+  ],
+  "matched_target_swap_rate": 0.04,
+  "matched_target_mean_loss": 0.00025,
+  "matched_tolerance_swap_rate": 0.008,
+  "matched_tolerance_mean_loss": 0.000065,
+  "personalization_cap_minimum_factor": 0.55,
+  "personalization_maximum_breadth": 6,
+  "personalization_minimum_history": 5,
+  "paired_bootstrap_draws": 5000,
+  "paired_bootstrap_seed": 20261210
+}
